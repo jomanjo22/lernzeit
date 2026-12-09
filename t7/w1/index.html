@@ -1,0 +1,214 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Der Plastik-Check · Woche 1</title><style>
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"DM Sans",system-ui,-apple-system,sans-serif;color:#1f2937;background:#f3f6f6;font-size:17px;line-height:1.4}
+.wrap{max-width:940px;margin:0 auto;background:#fff;min-height:100vh;padding:0 22px 40px;box-shadow:0 0 30px rgba(0,0,0,.06)}
+.band{height:14px;background:#334155;margin:0 -22px}
+.kz{display:flex;justify-content:space-between;align-items:flex-end;padding:18px 0 12px;border-bottom:1px solid #d1d5db;gap:12px}
+.fach{font-size:12px;color:#334155;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+h1{margin:2px 0;font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.1}.sub{font-size:15px;color:#6b7280}
+.stempel{width:72px;height:72px;border-radius:50%;border:3px solid #334155;color:#334155;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;transform:rotate(-8deg);flex:none}.stempel span{font-size:14px;margin-right:2px}
+.card{border:1px solid #d1d5db;border-radius:12px;padding:12px 14px;margin:14px 0}.card h4{margin:0 0 8px;color:#334155;font-size:15px}
+.namen{display:grid;grid-template-columns:2fr 1fr;gap:10px}.namen label{font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.08em}
+.namen input{width:100%;font-size:18px;padding:8px 10px;border:1.5px solid #cbd5e1;border-radius:8px;font-family:inherit}
+.hinweis{font-size:13px;color:#6b7280;margin:4px 0 6px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.chip{border:1px solid #e5e7eb;border-radius:9px;padding:8px 10px;font-size:14px;display:flex;align-items:center;gap:8px;cursor:pointer;background:#fff}
+.chip b{color:#334155;font-size:17px}.chip span{flex:1}.chip.st{border-style:dashed}
+.chip .stat{width:24px;height:24px;border-radius:50%;border:2px solid #cbd5e1;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;font-style:normal}
+.chip.ok{background:#ecfdf5;border-color:#6ee7b7}.chip.ok .stat{background:#059669;border-color:#059669}
+.merke{background:#f1f5f9;border-radius:14px;padding:14px 16px;margin:14px 0;border-left:6px solid #334155}
+.merke .h{display:block;color:#334155;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;margin-bottom:6px}
+.wsp td{padding:3px 8px 3px 0;font-size:15px;vertical-align:top}
+.sek{margin:24px 0 4px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#334155;display:flex;gap:8px;align-items:center}
+.sek:after{content:"";flex:1;height:1px;background:#334155;opacity:.4}
+.zeile{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px dotted #d1d5db}
+.rand{border-right:3px solid #334155;padding-right:12px;font-size:13px;color:#4b5563}.rand.st{border-right-style:dashed}
+.rand .nr{font-size:36px;font-weight:800;color:#334155;line-height:1}
+.niv{display:flex;gap:4px;margin:6px 0 2px}.niv i{width:11px;height:11px;border-radius:50%;border:1.5px solid #334155;display:block}.niv i.on{background:#334155}
+.min{color:#6b7280;margin-bottom:6px}
+.rk,.rt,.ra{border-radius:8px;padding:6px 8px;margin-top:6px;line-height:1.3}
+.rk{background:#ecfdf5;border:1px solid #a7f3d0}.rt{background:#fffbeb;border:1px solid #fde68a}.ra{background:#fef2f2;border:1px solid #fecaca}
+.rk>b:first-child,.rt>b:first-child,.ra>b:first-child{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.rk>b:first-child{color:#047857}.rt>b:first-child{color:#b45309}.ra>b:first-child{color:#b91c1c}
+h3{margin:0 0 10px;font-size:20px;line-height:1.3}
+table.g{border-collapse:separate;border-spacing:0;width:100%;border:1px solid #d1d5db;border-radius:10px;overflow:hidden;font-size:16px}
+table.g td,table.g th{border-right:1px solid #e5e7eb;border-bottom:1px solid #e5e7eb;padding:7px 5px;text-align:center}
+table.g tr>*:last-child{border-right:0}table.g tr:last-child>*{border-bottom:0}table.g th{background:#f1f5f9;color:#0f172a}
+table.g th.l,table.g td.l{text-align:left;padding-left:10px;font-weight:500}
+.bx{width:44px;height:44px;border:2px solid #cbd5e1;border-radius:10px;background:#fff;font-weight:800;font-size:19px;font-family:inherit;color:#1f2937;cursor:pointer}
+.bx.sel{border-color:#334155;background:#334155;color:#fff;border-radius:50%}
+tr.no .bx.sel{background:#dc2626;border-color:#dc2626}tr.ok .bx.sel{background:#059669;border-color:#059669}
+.wortreihe{display:flex;align-items:center;gap:6px;margin-top:12px;font-weight:700;color:#334155;flex-wrap:wrap}
+.wb{width:38px;height:44px;border:2px solid #334155;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#1f2937}
+input.n,select.n{font-family:inherit;font-size:18px;padding:6px;border:2px solid #cbd5e1;border-radius:8px;width:100%;max-width:110px;text-align:center;background:#fff;color:#1f2937}
+select.n{max-width:190px;font-size:16px}
+textarea.frei{width:100%;font-family:inherit;font-size:17px;line-height:1.5;padding:8px 10px;border:2px solid #cbd5e1;border-radius:10px;background:repeating-linear-gradient(#fff 0 25px,#e5e7eb 25px 26px);resize:vertical}
+.starter{font-size:14px;color:#4b5563;margin-bottom:4px}
+.n.ok,.fld.ok{border-color:#059669!important;background-color:#ecfdf5}.n.no,.fld.no{border-color:#dc2626!important;background-color:#fef2f2}
+.reihe{border:2px solid transparent;border-radius:12px;padding:4px}
+.ritems{display:flex;flex-direction:column;gap:8px;margin-bottom:8px}
+.rk-item{display:flex;align-items:center;gap:10px;text-align:left;font-family:inherit;font-size:16px;padding:10px 12px;border:2px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer;color:#1f2937}
+.rk-item .rn{width:30px;height:30px;border-radius:50%;border:2px solid #cbd5e1;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800}
+.rk-item.on{border-color:#334155}.rk-item.on .rn{background:#334155;border-color:#334155;color:#fff}
+.quelle{border:2px solid #e5e7eb;border-radius:12px;padding:12px 14px;line-height:2;font-size:17px;background:#fffdf7}
+.mw{padding:2px 2px;border-radius:4px;cursor:pointer}.mw.on{background:#fde68a;box-shadow:0 0 0 2px #f59e0b inset}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.feld{border:1px solid #e5e7eb;border-radius:12px;padding:6px 8px;position:relative;background:#fff}.feld .bl{position:absolute;left:10px;top:6px;font-weight:800;color:#334155}
+.feld svg,svg.fig{display:block;width:100%;height:auto}
+.zeichnen{touch-action:none;cursor:crosshair;border-radius:10px;border:2px solid transparent}
+.fig .v{font:700 12px "DM Sans",system-ui;fill:#1f2937}.fig .g{font:700 14px "DM Sans",system-ui;fill:#334155}.fig .sl{font:700 11px "DM Sans",system-ui;fill:#6b7280}.fig .q{font:800 15px system-ui;fill:#dc2626}
+.pruef{display:flex;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+button.p{font-family:inherit;font-size:16px;font-weight:700;background:#334155;color:#fff;border:0;border-radius:10px;padding:10px 18px;cursor:pointer;min-height:44px}
+button.s{font-family:inherit;font-size:15px;background:#fff;color:#334155;border:2px solid #334155;border-radius:10px;padding:8px 14px;cursor:pointer}
+.fb{font-weight:700;font-size:16px}.fb.ok{color:#059669}.fb.no{color:#b45309}
+.selbst td{padding:6px 4px;font-size:16px}.selbst td.c{text-align:center;width:60px}.selbst input{width:24px;height:24px;accent-color:#334155}
+.abgabe{background:#334155;color:#fff;border-radius:14px;padding:16px;margin-top:22px}.abgabe h4{margin:0 0 6px;font-size:18px}.abgabe p{margin:0 0 10px;font-size:15px}
+.abgabe button{font-family:inherit;font-size:16px;font-weight:700;border-radius:10px;padding:11px 16px;border:0;cursor:pointer;margin:4px 8px 4px 0}
+.abgabe .pdf{background:#fff;color:#334155}.abgabe .weg{background:transparent;color:#fff;border:2px solid #fff}
+footer{margin-top:26px;font-size:12px;color:#6b7280;border-top:1px solid #e5e7eb;padding-top:8px}
+#geoBtn{position:fixed;right:18px;bottom:18px;z-index:50;background:#1f2937;color:#fff;border:0;border-radius:30px;padding:12px 18px;font-weight:700;font-size:16px;font-family:inherit;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#geo{position:fixed;left:0;top:0;z-index:40;width:340px;height:190px;transform-origin:170px 172px;display:none;touch-action:none}#geo.on{display:block}
+#geoCtl{position:fixed;right:18px;bottom:74px;z-index:50;display:none;gap:6px}#geoCtl.on{display:flex}
+#geoCtl button{font-weight:700;font-size:16px;font-family:inherit;border:0;border-radius:10px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.2);padding:10px 12px}
+@media (max-width:760px){.zeile{grid-template-columns:minmax(0,1fr)}.rand{border-right:0;border-bottom:3px solid #334155;padding:0 0 8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.rand .rk,.rand .rt,.rand .ra{margin:0}
+.chips{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:minmax(0,1fr)}}
+</style><script src="../../lib/jspdf.umd.min.js"></script></head><body><div class="wrap"><div class="band"></div>
+<div class="kz"><div><div class="fach">Technik · Klasse 7 · Lernzeit</div><h1>Der Plastik-Check</h1><div class="sub">Arbeitsblatt zum Film · Kunststoff im Alltag, Herstellung und Umwelt</div></div><div class="stempel"><span>W</span>1</div></div>
+<div class="card"><div class="namen"><div><label for="name">Name</label><input id="name" autocomplete="off"></div><div><label for="klasse">Klasse</label><input id="klasse" autocomplete="off" value="W7a"></div></div>
+<div class="hinweis">🔒 Alles bleibt nur auf diesem iPad. Wenn du den Tab schließt, ist alles gelöscht. Gib zuerst ab!</div></div>
+<div class="card"><h4>Mein Lernzeit-Pass <span style="font-weight:400;color:#6b7280;font-size:13px">– Haken kommt, wenn alles richtig ist</span></h4><div class="chips"><div class="chip" id="c1" onclick="document.getElementById('t1').scrollIntoView({behavior:'smooth'})"><b>1</b><span>Plastik-Detektiv</span><i class="stat">✓</i></div><div class="chip" id="c2" onclick="document.getElementById('t2').scrollIntoView({behavior:'smooth'})"><b>2</b><span>Erdöl</span><i class="stat">✓</i></div><div class="chip" id="c3" onclick="document.getElementById('t3').scrollIntoView({behavior:'smooth'})"><b>3</b><span>Vom Erdöl zum Helm</span><i class="stat">✓</i></div><div class="chip" id="c4" onclick="document.getElementById('t4').scrollIntoView({behavior:'smooth'})"><b>4</b><span>Plastik im Meer</span><i class="stat">✓</i></div><div class="chip" id="c5" onclick="document.getElementById('t5').scrollIntoView({behavior:'smooth'})"><b>5</b><span>Plastik sparen</span><i class="stat">✓</i></div><div class="chip st" id="c7" onclick="document.getElementById('t7').scrollIntoView({behavior:'smooth'})"><b>★</b><span>Drei Kunststoff-Gruppen</span><i class="stat">✓</i></div></div></div>
+<div class="card"><h4>🎬 Film: „Der Plastik-Check“ · Checker Tobi (BR / ARD) · 24 min</h4><p style="margin:0 0 8px">Schau den Film in Teilen. Nach jedem Teil bearbeitest du eine Aufgabe.</p><a href="https://www.youtube.com/watch?v=lF9RFcKiSCs" target="_blank" rel="noopener" style="display:inline-block;background:#334155;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none">▶ Film öffnen (YouTube)</a><div class="hinweis">Der Film öffnet sich auf YouTube in einem neuen Tab.</div></div><div class="sek">Vor dem Film</div><div class="zeile task" id="t1" data-nr="1"><aside class="rand"><div class="nr">1</div><div class="niv"><i class="on"></i><i></i><i></i></div><div class="min">≈ 5 min</div><div class="rt"><b>Tipp</b>Kunststoff ist oft leicht und biegsam.</div></aside><div><h3>Ist das aus Kunststoff? Tippe den Buchstaben an.</h3><table class="g"><tr><th></th><th>ja</th><th>nein</th></tr><tr class="fld" id="a1r0" data-t="raster" data-l="MA==" data-n="die Zahnbürste" data-wort="a1"><th class="l">die Zahnbürste</th><td><button class="bx" data-c="0" onclick="tippe(this)">T</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">O</button></td></tr><tr class="fld" id="a1r1" data-t="raster" data-l="MQ==" data-n="die Glasflasche" data-wort="a1"><th class="l">die Glasflasche</th><td><button class="bx" data-c="0" onclick="tippe(this)">U</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">E</button></td></tr><tr class="fld" id="a1r2" data-t="raster" data-l="MA==" data-n="die Steckdose" data-wort="a1"><th class="l">die Steckdose</th><td><button class="bx" data-c="0" onclick="tippe(this)">C</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">R</button></td></tr><tr class="fld" id="a1r3" data-t="raster" data-l="MA==" data-n="der Fleece-Pulli" data-wort="a1"><th class="l">der Fleece-Pulli</th><td><button class="bx" data-c="0" onclick="tippe(this)">H</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">B</button></td></tr><tr class="fld" id="a1r4" data-t="raster" data-l="MQ==" data-n="das Holzbrett" data-wort="a1"><th class="l">das Holzbrett</th><td><button class="bx" data-c="0" onclick="tippe(this)">M</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">N</button></td></tr><tr class="fld" id="a1r5" data-t="raster" data-l="MA==" data-n="der Küchenschwamm" data-wort="a1"><th class="l">der Küchenschwamm</th><td><button class="bx" data-c="0" onclick="tippe(this)">I</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">A</button></td></tr><tr class="fld" id="a1r6" data-t="raster" data-l="MQ==" data-n="die Alufolie" data-wort="a1"><th class="l">die Alufolie</th><td><button class="bx" data-c="0" onclick="tippe(this)">D</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">K</button></td></tr></table><div class="wortreihe">Lösungswort:<span class="wb" id="a1w0"></span><span class="wb" id="a1w1"></span><span class="wb" id="a1w2"></span><span class="wb" id="a1w3"></span><span class="wb" id="a1w4"></span><span class="wb" id="a1w5"></span><span class="wb" id="a1w6"></span></div><div class="pruef"><button class="p" onclick="pruefe('1')">Prüfen</button><span class="fb" id="fb1"></span></div></div></div><div class="sek">Film Teil 1: Woher kommt Plastik?</div><div class="zeile task" id="t2" data-nr="2"><aside class="rand"><div class="nr">2</div><div class="niv"><i class="on"></i><i></i><i></i></div><div class="min">≈ 8 min</div><div class="rt"><b>🎬 Film</b>Minute 0:40 – 9:30</div></aside><div><h3>Wahr oder falsch? Tippe den Buchstaben an.</h3><table class="g"><tr><th></th><th>wahr</th><th>falsch</th></tr><tr class="fld" id="a2r0" data-t="raster" data-l="MA==" data-n="Kunststoff nennen wir im Alltag auch Plastik." data-wort="a2"><th class="l">Kunststoff nennen wir im Alltag auch Plastik.</th><td><button class="bx" data-c="0" onclick="tippe(this)">S</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">O</button></td></tr><tr class="fld" id="a2r1" data-t="raster" data-l="MQ==" data-n="Plastik verrottet so schnell wie Holz." data-wort="a2"><th class="l">Plastik verrottet so schnell wie Holz.</th><td><button class="bx" data-c="0" onclick="tippe(this)">L</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">P</button></td></tr><tr class="fld" id="a2r2" data-t="raster" data-l="MA==" data-n="Plastik macht man aus Erdöl." data-wort="a2"><th class="l">Plastik macht man aus Erdöl.</th><td><button class="bx" data-c="0" onclick="tippe(this)">A</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">E</button></td></tr><tr class="fld" id="a2r3" data-t="raster" data-l="MQ==" data-n="Das Erdöl liegt unter der Erde in einem großen See." data-wort="a2"><th class="l">Das Erdöl liegt unter der Erde in einem großen See.</th><td><button class="bx" data-c="0" onclick="tippe(this)">I</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">R</button></td></tr><tr class="fld" id="a2r4" data-t="raster" data-l="MA==" data-n="Die Pumpe heißt Pferdekopf-Pumpe." data-wort="a2"><th class="l">Die Pumpe heißt Pferdekopf-Pumpe.</th><td><button class="bx" data-c="0" onclick="tippe(this)">E</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">U</button></td></tr><tr class="fld" id="a2r5" data-t="raster" data-l="MQ==" data-n="Erdöl gibt es unendlich viel." data-wort="a2"><th class="l">Erdöl gibt es unendlich viel.</th><td><button class="bx" data-c="0" onclick="tippe(this)">T</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">N</button></td></tr></table><div class="wortreihe">Lösungswort:<span class="wb" id="a2w0"></span><span class="wb" id="a2w1"></span><span class="wb" id="a2w2"></span><span class="wb" id="a2w3"></span><span class="wb" id="a2w4"></span><span class="wb" id="a2w5"></span></div><div class="pruef"><button class="p" onclick="pruefe('2')">Prüfen</button><span class="fb" id="fb2"></span></div></div></div><div class="sek">Film Teil 2: Vom Erdöl zum Helm</div><div class="card"><h4>Wortspeicher</h4><table class="wsp"><tr><td><b>das Erdöl</b></td><td>Rohstoff aus der Erde, daraus macht man Kunststoff</td></tr><tr><td><b>die Raffinerie</b></td><td>Fabrik, in der man Erdöl kocht und trennt</td></tr><tr><td><b>das Granulat</b></td><td>kleine Kunststoff-Kügelchen</td></tr></table></div><div class="zeile task" id="t3" data-nr="3"><aside class="rand"><div class="nr">3</div><div class="niv"><i class="on"></i><i class="on"></i><i></i></div><div class="min">≈ 10 min</div><div class="rt"><b>🎬 Film</b>Minute 11:40 – 16:40</div><div class="rt"><b>Tipp</b>Fang beim Boden an. Am Ende kommt der Helm.</div></aside><div><h3>Bringe die Schritte in die richtige Reihenfolge.</h3><div class="fld reihe" id="a3" data-t="reihe" data-l="WyJFaW5lIFB1bXBlIGhvbHQgZGFzIEVyZMO2bCBhdXMgZGVtIEJvZGVuLiIsICJaw7xnZSBicmluZ2VuIGRhcyBFcmTDtmwgenVyIFJhZmZpbmVyaWUuIiwgIkluIGRlciBSYWZmaW5lcmllIHdpcmQgZGFzIEVyZMO2bCBnZWtvY2h0LiBFcyBlbnRzdGVodCBCZW56aW4uIiwgIkRhcyBCZW56aW4gd2lyZCBlcmhpdHp0LiBFcyBlbnRzdGVodCBlaW4gR2FzLiIsICJEaWUgVGVpbGNoZW4gYmlsZGVuIEtldHRlbiB1bmQgZMO8bm5lIEbDpGRlbi4iLCAiRWluZSBNYXNjaGluZSBzY2huZWlkZXQga2xlaW5lIEvDvGdlbGNoZW46IGRhcyBHcmFudWxhdC4iLCAiRGFzIEdyYW51bGF0IHdpcmQgZ2VzY2htb2x6ZW4gdW5kIGluIGVpbmUgRm9ybSBnZXByZXNzdC4iXQ==" data-n="Reihenfolge Erdöl → Helm"><div class="hinweis">Tippe in der richtigen Reihenfolge. Falsch getippt? „Neu“ drücken.</div><div class="ritems"><button class="rk-item" data-v="Eine Maschine schneidet kleine Kügelchen: das Granulat." onclick="reiheTipp(this)"><span class="rn"></span>Eine Maschine schneidet kleine Kügelchen: das Granulat.</button><button class="rk-item" data-v="Das Granulat wird geschmolzen und in eine Form gepresst." onclick="reiheTipp(this)"><span class="rn"></span>Das Granulat wird geschmolzen und in eine Form gepresst.</button><button class="rk-item" data-v="Die Teilchen bilden Ketten und dünne Fäden." onclick="reiheTipp(this)"><span class="rn"></span>Die Teilchen bilden Ketten und dünne Fäden.</button><button class="rk-item" data-v="Eine Pumpe holt das Erdöl aus dem Boden." onclick="reiheTipp(this)"><span class="rn"></span>Eine Pumpe holt das Erdöl aus dem Boden.</button><button class="rk-item" data-v="Das Benzin wird erhitzt. Es entsteht ein Gas." onclick="reiheTipp(this)"><span class="rn"></span>Das Benzin wird erhitzt. Es entsteht ein Gas.</button><button class="rk-item" data-v="Züge bringen das Erdöl zur Raffinerie." onclick="reiheTipp(this)"><span class="rn"></span>Züge bringen das Erdöl zur Raffinerie.</button><button class="rk-item" data-v="In der Raffinerie wird das Erdöl gekocht. Es entsteht Benzin." onclick="reiheTipp(this)"><span class="rn"></span>In der Raffinerie wird das Erdöl gekocht. Es entsteht Benzin.</button></div><button class="s" onclick="reiheNeu('a3')">↺ Neu</button></div><div class="pruef"><button class="p" onclick="pruefe('3')">Prüfen</button><span class="fb" id="fb3"></span></div></div></div><div class="sek">Film Teil 3: Plastik in der Umwelt</div><div class="zeile task" id="t4" data-nr="4"><aside class="rand"><div class="nr">4</div><div class="niv"><i class="on"></i><i></i><i></i></div><div class="min">≈ 8 min</div><div class="rt"><b>🎬 Film</b>Minute 16:55 – 20:20</div><div class="rk"><b>✓ Kontrolle</b>Ein Wort bleibt übrig.</div></aside><div><h3>Fülle die Lücken.</h3><div class="hinweis">Wörter: Fische · gelbe · Steine · Stückchen · Strömungen · verrottet</div><p>a) Eine Plastikflasche <input class="n fld" id="a4_0" data-t="text" data-l="WyJ2ZXJyb3R0ZXQiXQ==" data-n="Lücke a" autocomplete="off" autocapitalize="off" spellcheck="false" style="max-width:150px;text-align:left"> nicht wie Holz.</p><p>b) Im Meer zerfällt Plastik in winzige <input class="n fld" id="a4_1" data-t="text" data-l="WyJTdMO8Y2tjaGVuIiwgIlN0w7xja2UiLCAiVGVpbGNoZW4iXQ==" data-n="Lücke b" autocomplete="off" autocapitalize="off" spellcheck="false" style="max-width:150px;text-align:left"> .</p><p>c)  <input class="n fld" id="a4_2" data-t="text" data-l="WyJGaXNjaGUiXQ==" data-n="Lücke c" autocomplete="off" autocapitalize="off" spellcheck="false" style="max-width:150px;text-align:left"> fressen die kleinen Plastikteile.</p><p>d) Meeres- <input class="n fld" id="a4_3" data-t="text" data-l="WyJTdHLDtm11bmdlbiIsICJTdHLDtm11bmciXQ==" data-n="Lücke d" autocomplete="off" autocapitalize="off" spellcheck="false" style="max-width:150px;text-align:left"> sammeln den Müll in großen Strudeln.</p><p>e) Darum werfen wir Plastikmüll in die <input class="n fld" id="a4_4" data-t="text" data-l="WyJnZWxiZSIsICJHZWxiZSJd" data-n="Lücke e" autocomplete="off" autocapitalize="off" spellcheck="false" style="max-width:150px;text-align:left"> Tonne.</p><div class="pruef"><button class="p" onclick="pruefe('4')">Prüfen</button><span class="fb" id="fb4"></span></div></div></div><div class="sek">Film Teil 4: Plastik sparen</div><div class="zeile task" id="t5" data-nr="5"><aside class="rand"><div class="nr">5</div><div class="niv"><i class="on"></i><i class="on"></i><i></i></div><div class="min">≈ 8 min</div><div class="rt"><b>🎬 Film</b>Minute 20:20 – 23:40</div></aside><div><h3>Hilft das beim Plastik-Sparen? Tippe den Buchstaben an.</h3><table class="g"><tr><th></th><th>hilft</th><th>hilft nicht</th></tr><tr class="fld" id="a5r0" data-t="raster" data-l="MA==" data-n="Ich kaufe mit Stoffbeutel oder Korb ein." data-wort="a5"><th class="l">Ich kaufe mit Stoffbeutel oder Korb ein.</th><td><button class="bx" data-c="0" onclick="tippe(this)">U</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">A</button></td></tr><tr class="fld" id="a5r1" data-t="raster" data-l="MQ==" data-n="Ich nehme bei jedem Einkauf eine neue Plastiktüte." data-wort="a5"><th class="l">Ich nehme bei jedem Einkauf eine neue Plastiktüte.</th><td><button class="bx" data-c="0" onclick="tippe(this)">F</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">M</button></td></tr><tr class="fld" id="a5r2" data-t="raster" data-l="MA==" data-n="Ich benutze mein Spielzeug lange." data-wort="a5"><th class="l">Ich benutze mein Spielzeug lange.</th><td><button class="bx" data-c="0" onclick="tippe(this)">W</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">S</button></td></tr><tr class="fld" id="a5r3" data-t="raster" data-l="MA==" data-n="Ich kaufe gebrauchte Sachen auf dem Flohmarkt." data-wort="a5"><th class="l">Ich kaufe gebrauchte Sachen auf dem Flohmarkt.</th><td><button class="bx" data-c="0" onclick="tippe(this)">E</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">I</button></td></tr><tr class="fld" id="a5r4" data-t="raster" data-l="MQ==" data-n="Ich werfe alte Sachen gleich weg und kaufe neu." data-wort="a5"><th class="l">Ich werfe alte Sachen gleich weg und kaufe neu.</th><td><button class="bx" data-c="0" onclick="tippe(this)">R</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">L</button></td></tr><tr class="fld" id="a5r5" data-t="raster" data-l="MA==" data-n="Ich trenne Plastikmüll, damit man ihn recyceln kann." data-wort="a5"><th class="l">Ich trenne Plastikmüll, damit man ihn recyceln kann.</th><td><button class="bx" data-c="0" onclick="tippe(this)">T</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">O</button></td></tr></table><div class="wortreihe">Lösungswort:<span class="wb" id="a5w0"></span><span class="wb" id="a5w1"></span><span class="wb" id="a5w2"></span><span class="wb" id="a5w3"></span><span class="wb" id="a5w4"></span><span class="wb" id="a5w5"></span></div><div class="pruef"><button class="p" onclick="pruefe('5')">Prüfen</button><span class="fb" id="fb5"></span></div></div></div><div class="zeile task" id="t6" data-nr="5b"><aside class="rand"><div class="nr">5b</div><div class="niv"><i class="on"></i><i class="on"></i><i></i></div><div class="min">≈ 4 min</div></aside><div><h3>Wie willst du Plastik sparen? Schreibe 2 Sätze.</h3><div class="starter">Satzanfang: <i>Ich will Plastik sparen. Ich …</i></div><textarea class="fld frei" id="a5b" data-t="frei" data-n="Plastik sparen – meine Sätze" rows="3"></textarea></div></div><div class="card"><h4>Aus dem Infoblatt: Drei Gruppen</h4><table class="wsp"><tr><td><b>Thermoplast</b></td><td>Bei Wärme … wird <b>weich</b>. Man kann ihn biegen und neu formen. <i>(Joghurtbecher, PET-Flasche, Acrylglas)</i></td></tr><tr><td><b>Duroplast</b></td><td>Bei Wärme … bleibt <b>hart</b>. Er schmilzt nicht, er verkohlt. <i>(Steckdose, Lichtschalter, Topfgriff)</i></td></tr><tr><td><b>Elastomer</b></td><td>Bei Wärme … bleibt <b>gummi-elastisch</b>. Er federt in seine Form zurück. <i>(Fahrradschlauch, Radiergummi, Dichtung)</i></td></tr></table></div><div class="zeile task" id="t7" data-nr="★"><aside class="rand st"><div class="nr">★</div><div class="niv"><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="min">≈ 8 min</div><div class="rk"><b>✓ Kontrolle</b>Jede Gruppe kommt genau 2-mal vor.</div></aside><div><h3>Zusatz: Zu welcher Gruppe gehört der Kunststoff?</h3><table class="g"><tr><td class="l">der Joghurtbecher</td><td><select class="n fld" id="s0" data-t="wahl" data-l="IlRoZXJtb3BsYXN0Ig==" data-n="der Joghurtbecher"><option value=""></option><option>Thermoplast</option><option>Duroplast</option><option>Elastomer</option></select></td></tr><tr><td class="l">die Steckdose</td><td><select class="n fld" id="s1" data-t="wahl" data-l="IkR1cm9wbGFzdCI=" data-n="die Steckdose"><option value=""></option><option>Thermoplast</option><option>Duroplast</option><option>Elastomer</option></select></td></tr><tr><td class="l">der Radiergummi</td><td><select class="n fld" id="s2" data-t="wahl" data-l="IkVsYXN0b21lciI=" data-n="der Radiergummi"><option value=""></option><option>Thermoplast</option><option>Duroplast</option><option>Elastomer</option></select></td></tr><tr><td class="l">die PET-Flasche</td><td><select class="n fld" id="s3" data-t="wahl" data-l="IlRoZXJtb3BsYXN0Ig==" data-n="die PET-Flasche"><option value=""></option><option>Thermoplast</option><option>Duroplast</option><option>Elastomer</option></select></td></tr><tr><td class="l">der Fahrradschlauch</td><td><select class="n fld" id="s4" data-t="wahl" data-l="IkVsYXN0b21lciI=" data-n="der Fahrradschlauch"><option value=""></option><option>Thermoplast</option><option>Duroplast</option><option>Elastomer</option></select></td></tr><tr><td class="l">der Lichtschalter</td><td><select class="n fld" id="s5" data-t="wahl" data-l="IkR1cm9wbGFzdCI=" data-n="der Lichtschalter"><option value=""></option><option>Thermoplast</option><option>Duroplast</option><option>Elastomer</option></select></td></tr></table><div class="pruef"><button class="p" onclick="pruefe('7')">Prüfen</button><span class="fb" id="fb7"></span></div></div></div>
+<div class="card selbst"><h4>Das kann ich jetzt</h4><table style="width:100%"><tr><td></td><td class="c">😟</td><td class="c">🙂</td><td class="c">😎</td></tr><tr><td>Ich erkenne Gegenstände aus Kunststoff.</td><td class="c"><input type="radio" name="se0" value="0"></td><td class="c"><input type="radio" name="se0" value="1"></td><td class="c"><input type="radio" name="se0" value="2"></td></tr><tr><td>Ich weiß: Kunststoff macht man meist aus Erdöl.</td><td class="c"><input type="radio" name="se1" value="0"></td><td class="c"><input type="radio" name="se1" value="1"></td><td class="c"><input type="radio" name="se1" value="2"></td></tr><tr><td>Ich kann den Weg vom Erdöl zum Produkt erklären.</td><td class="c"><input type="radio" name="se2" value="0"></td><td class="c"><input type="radio" name="se2" value="1"></td><td class="c"><input type="radio" name="se2" value="2"></td></tr><tr><td>Ich kenne Tipps zum Plastik-Sparen.</td><td class="c"><input type="radio" name="se3" value="0"></td><td class="c"><input type="radio" name="se3" value="1"></td><td class="c"><input type="radio" name="se3" value="2"></td></tr></table></div>
+<div class="abgabe"><h4>Fertig? So gibst du ab:</h4><p>1. Tippe auf „PDF erstellen“. 2. Lade das PDF in IServ bei <b>Aufgaben</b> hoch. 3. Tippe auf „Alles löschen“, damit das iPad für das nächste Kind frei ist.</p>
+<button class="pdf" onclick="abgabe()">📄 PDF erstellen</button><button class="weg" id="wegBtn" onclick="loeschen()">🗑 Alles löschen</button><div id="abMsg" style="margin-top:6px;font-weight:700"></div></div>
+<footer>CC BY-SA 4.0 · Erstellt mit KI-Unterstützung, redaktionell geprüft von der Lehrkraft. Grafiken: selbst programmierte SVG-Zeichnungen (keine KI-Bilder), sofern nicht als „KI-generiert“ markiert. Keine Daten werden gesendet oder gespeichert.</footer></div><script>const META={"titel": "Der Plastik-Check", "woche": 1, "datei": "T7_W1_Kunststoff", "key": "lz-T7_W1_Kunststoff"};
+const $ = id => document.getElementById(id);
+const L = el => { try { return JSON.parse(decodeURIComponent(escape(atob(el.dataset.l)))); } catch(e) { return null; } };
+const zahl = v => { const m = String(v||"").replace(",",".").match(/-?\d+(\.\d+)?/); return m ? parseFloat(m[0]) : NaN; };
+const norm = s => String(s||"").toLowerCase().replace(/[.,;:!?"„“'()]/g,"").replace(/\s+/g," ").trim();
+let st = {x:{}, ok:{}, tries:{}};
+
+function speichern(){
+  const f = {}; document.querySelectorAll("input.n,select.n,textarea.frei,#name,#klasse").forEach(e => f[e.id] = e.value);
+  document.querySelectorAll('.selbst input:checked').forEach(e => f[e.name] = e.value);
+  try { sessionStorage.setItem(META.key, JSON.stringify({f, st})); } catch(e) {}
+}
+function laden(){
+  let d; try { d = JSON.parse(sessionStorage.getItem(META.key) || "null"); } catch(e) {}
+  if (!d) return; st = Object.assign({x:{}, ok:{}, tries:{}}, d.st || {});
+  for (const [k, v] of Object.entries(d.f || {})) { const e = $(k); if (e) e.value = v; else { const r = document.querySelector(`input[name="${k}"][value="${v}"]`); if (r) r.checked = true; } }
+  for (const [id, v] of Object.entries(st.x)) { const e = $(id); if (!e) continue;
+    if (e.dataset.t === "raster") rasterZeig(e, v); else if (e.dataset.t === "reihe") reiheZeig(e, v);
+    else if (e.dataset.t === "mark") markZeig(e, v); else if (e.dataset.t === "zeichnen") zeichneZeig(e, v); }
+  for (const t of Object.keys(st.ok)) if (st.ok[t] && $("c"+t)) $("c"+t).classList.add("ok");
+}
+document.addEventListener("input", speichern); document.addEventListener("change", speichern);
+
+// Raster
+function rasterZeig(tr, c){
+  tr.querySelectorAll(".bx").forEach(b => b.classList.toggle("sel", +b.dataset.c === c));
+  const w = tr.dataset.wort, i = [...tr.parentElement.querySelectorAll("tr.fld")].indexOf(tr);
+  const b = tr.querySelector(`.bx[data-c="${c}"]`); if (w && $(w+"w"+i)) $(w+"w"+i).textContent = b ? b.textContent : "";
+}
+function tippe(b){ const tr = b.closest("tr"); st.x[tr.id] = +b.dataset.c; tr.classList.remove("ok","no"); rasterZeig(tr, +b.dataset.c); speichern(); }
+// Reihe
+function reiheZeig(el, arr){ el.querySelectorAll(".rk-item").forEach(b => { const i = arr.indexOf(b.dataset.v); b.classList.toggle("on", i >= 0); b.querySelector(".rn").textContent = i >= 0 ? i+1 : ""; }); }
+function reiheTipp(b){ const el = b.closest(".reihe"); const a = st.x[el.id] || []; if (!a.includes(b.dataset.v)) a.push(b.dataset.v); st.x[el.id] = a; el.classList.remove("ok","no"); reiheZeig(el, a); speichern(); }
+function reiheNeu(id){ st.x[id] = []; $(id).classList.remove("ok","no"); reiheZeig($(id), []); speichern(); }
+// Markieren
+function markZeig(el, arr){ el.querySelectorAll(".mw").forEach(s => s.classList.toggle("on", arr.includes(+s.dataset.i))); }
+function markTipp(s){ const el = s.closest(".quelle"); let a = st.x[el.id] || []; const i = +s.dataset.i; a = a.includes(i) ? a.filter(x => x !== i) : a.concat(i); st.x[el.id] = a; el.classList.remove("ok","no"); markZeig(el, a); speichern(); }
+// Zeichnen
+function zeichneZeig(s, a){
+  const sx = +s.dataset.sx, sy = +s.dataset.sy, R = +s.dataset.r, x = sx + R*Math.cos(a*Math.PI/180), y = sy - R*Math.sin(a*Math.PI/180);
+  const l = s.querySelector(".zl2"), h = s.querySelector(".zh"); l.setAttribute("x2", x); l.setAttribute("y2", y); h.setAttribute("cx", x); h.setAttribute("cy", y); h.setAttribute("r", 10);
+}
+document.querySelectorAll("svg.zeichnen").forEach(s => {
+  let down = false;
+  const zu = ev => { const p = s.createSVGPoint(); p.x = ev.clientX; p.y = ev.clientY; const q = p.matrixTransform(s.getScreenCTM().inverse());
+    let a = Math.atan2(-(q.y - +s.dataset.sy), q.x - +s.dataset.sx) * 180/Math.PI; if (a < 0) a += 360; st.x[s.id] = a; s.classList.remove("ok","no"); zeichneZeig(s, a); };
+  s.addEventListener("pointerdown", e => { down = true; s.setPointerCapture(e.pointerId); zu(e); e.preventDefault(); });
+  s.addEventListener("pointermove", e => { if (down) zu(e); });
+  s.addEventListener("pointerup", () => { down = false; speichern(); });
+});
+
+// Prüfen
+function wert(el){ const t = el.dataset.t;
+  if (t === "num" || t === "wahl" || t === "text" || t === "frei") return el.value;
+  return st.x[el.id]; }
+function richtig(el){ const t = el.dataset.t, l = L(el), v = wert(el);
+  if (t === "num") return Math.abs(zahl(v) - l[0]) <= l[1];
+  if (t === "wahl") return v === l;
+  if (t === "text") return l.some(x => norm(x) === norm(v));
+  if (t === "raster") return v === l;
+  if (t === "reihe") return Array.isArray(v) && v.length === l.length && v.every((x, i) => x === l[i]);
+  if (t === "mark") return Array.isArray(v) && v.length === l.length && l.every(i => v.includes(i));
+  if (t === "zeichnen") return v !== undefined && Math.abs(((v - l[0] + 540) % 360) - 180) <= l[1];
+  return null; }
+function pruefe(task){
+  let r = 0, n = 0;
+  $("t"+task).querySelectorAll(".fld").forEach(el => { if (el.dataset.t === "frei") return; n++; const ok = richtig(el); if (ok) r++;
+    el.classList.remove("ok","no"); if (wert(el) !== undefined && wert(el) !== "" || el.dataset.t !== "raster") el.classList.add(ok ? "ok" : "no"); });
+  st.tries[task] = (st.tries[task] || 0) + 1;
+  const fb = $("fb"+task), alles = r === n;
+  fb.className = "fb " + (alles ? "ok" : "no");
+  fb.textContent = alles ? "✓ Super, alles richtig!" : `${r} von ${n} richtig. Schau dir die roten Felder noch einmal an.`;
+  if (alles && !st.ok[task]) st.ok[task] = st.tries[task];
+  if ($("c"+task)) $("c"+task).classList.toggle("ok", !!st.ok[task]); speichern();
+  return [r, n];
+}
+
+// Abgabe
+function gr(s){ return String(s).replace(/α/g,"alpha").replace(/β/g,"beta").replace(/γ/g,"gamma").replace(/δ/g,"delta").replace(/★/g,"*").replace(/→/g,"->").replace(/[„“]/g,'"'); }
+function anzeige(el){ const t = el.dataset.t, v = wert(el);
+  if (t === "raster") { const b = el.querySelector(`.bx[data-c="${v}"]`); return b ? b.textContent : "–"; }
+  if (t === "reihe") return (v && v.length) ? v.map((x, i) => `${i+1}. ${x}`).join("  ") : "–";
+  if (t === "mark") return (v && v.length) ? v.map(i => el.querySelector(`.mw[data-i="${i}"]`).textContent).join(", ") : "–";
+  if (t === "zeichnen") return v === undefined ? "–" : Math.round(v) + "°";
+  return v || "–"; }
+function abgabe(){
+  const name = $("name").value.trim();
+  if (!name) { $("abMsg").textContent = "Bitte schreibe zuerst oben deinen Namen hin."; $("name").scrollIntoView({behavior:"smooth", block:"center"}); return; }
+  $("abMsg").textContent = "";
+  const z = [["h", `${META.titel} · Woche ${META.woche} · Abgabe`], ["t", `Name: ${name}    Klasse: ${$("klasse").value}    Datum: ${new Date().toLocaleDateString("de-DE")}`], ["l"]];
+  let fertig = 0, gesamt = 0;
+  document.querySelectorAll(".task").forEach(task => { const id = task.id.slice(1); const pr = task.querySelector(".pruef");
+    let kopf = `${task.dataset.nr} ${task.querySelector("h3").textContent}`;
+    if (pr) { gesamt++; const [r, n] = pruefe(id); if (r === n) fertig++;
+      kopf += st.ok[id] ? `  (alles richtig, im ${st.ok[id]}. Versuch)` : `  (${r} von ${n} richtig)`; }
+    z.push(["b", kopf]);
+    task.querySelectorAll(".fld").forEach(el => { const ok = el.dataset.t === "frei" ? "" : (richtig(el) ? "  [richtig]" : "  [falsch]"); z.push(["t", `${el.dataset.n}: ${anzeige(el)}${ok}`]); });
+  });
+  z.push(["l"]); z.push(["b", "Das kann ich jetzt"]);
+  const sm = ["noch nicht", "mit Hilfe", "sicher"];
+  document.querySelectorAll(".selbst tr").forEach((tr, i) => { if (i === 0) return; const c = tr.querySelector("input:checked"); z.push(["t", `${tr.cells[0].textContent}  ->  ${c ? sm[+c.value] : "–"}`]); });
+  z.push(["l"]); z.push(["t", `Lernzeit-Pass: ${fertig} von ${gesamt} Aufgaben komplett richtig.`]);
+  if (!window.jspdf) { $("abMsg").textContent = "PDF geht hier nicht. Bitte die Seite über den QR-Code öffnen."; return; }
+  const doc = new window.jspdf.jsPDF({unit:"mm", format:"a4"}); let y = 18;
+  const ak = getComputedStyle(document.querySelector(".band")).backgroundColor.match(/\d+/g).map(Number);
+  doc.setFillColor(...ak); doc.rect(0,0,210,6,"F");
+  z.forEach(([k, t0]) => { const t = gr(t0 || "");
+    if (y > 280) { doc.addPage(); y = 18; }
+    if (k === "h") { doc.setFont("helvetica","bold"); doc.setFontSize(16); doc.setTextColor(...ak); doc.splitTextToSize(t, 180).forEach(s => { doc.text(s, 15, y); y += 7; }); y += 1; }
+    else if (k === "b") { doc.setFont("helvetica","bold"); doc.setFontSize(11.5); doc.setTextColor(31,41,55); y += 2; doc.splitTextToSize(t, 180).forEach(s => { doc.text(s, 15, y); y += 5.5; }); }
+    else if (k === "t") { doc.setFont("helvetica","normal"); doc.setFontSize(10.5); doc.setTextColor(31,41,55); doc.splitTextToSize(t, 175).forEach(s => { if (y > 285) { doc.addPage(); y = 18; } doc.text(s, 18, y); y += 5.2; }); }
+    else { doc.setDrawColor(200); doc.line(15, y, 195, y); y += 5; } });
+  doc.setFontSize(7.5); doc.setTextColor(120); doc.text("Erstellt auf dem iPad. Keine Daten wurden gesendet. Arbeitsblatt mit KI-Unterstützung erstellt, von der Lehrkraft geprüft.", 15, 292);
+  doc.save(`${META.datei}_${name.replace(/[^A-Za-zÄÖÜäöüß0-9]+/g,"_")}.pdf`);
+}
+function loeschen(){
+  const b = $("wegBtn"); if (!b.dataset.sicher) { b.dataset.sicher = 1; b.textContent = "Sicher? Nochmal tippen"; setTimeout(() => { delete b.dataset.sicher; b.textContent = "🗑 Alles löschen"; }, 4000); return; }
+  try { sessionStorage.removeItem(META.key); } catch(e) {} location.reload();
+}
+// Geodreieck
+const geo = $("geo"); let gx = 40, gy = 160, gr0 = 0;
+function geoSet(){ if (geo) geo.style.transform = `translate(${gx}px, ${gy}px) rotate(${gr0}deg)`; }
+function geoToggle(){ geo.classList.toggle("on"); $("geoCtl").classList.toggle("on"); geoSet(); }
+function geoRot(d){ gr0 += d; geoSet(); }
+if (geo) { let mode = null, sx, sy, ox, oy;
+  geo.addEventListener("pointerdown", e => { geo.setPointerCapture(e.pointerId); mode = e.target.id === "geoRotH" ? "rot" : "move"; sx = e.clientX; sy = e.clientY; ox = gx; oy = gy; e.preventDefault(); });
+  geo.addEventListener("pointermove", e => { if (!mode) return; if (mode === "move") { gx = ox + e.clientX - sx; gy = oy + e.clientY - sy; } else { gr0 = Math.atan2(e.clientY - (gy+172), e.clientX - (gx+170)) * 180/Math.PI + 90; } geoSet(); });
+  geo.addEventListener("pointerup", () => mode = null); }
+laden();
+</script></body></html>
