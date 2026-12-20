@@ -1,0 +1,214 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Der Weihnachtsdieb · Weihnachts-Lernzeit</title><style>
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"DM Sans",system-ui,-apple-system,sans-serif;color:#1f2937;background:#f3f6f6;font-size:17px;line-height:1.4}
+.wrap{max-width:940px;margin:0 auto;background:#fff;min-height:100vh;padding:0 22px 40px;box-shadow:0 0 30px rgba(0,0,0,.06)}
+.band{height:14px;background:#9f1239;margin:0 -22px}
+.kz{display:flex;justify-content:space-between;align-items:flex-end;padding:18px 0 12px;border-bottom:1px solid #d1d5db;gap:12px}
+.fach{font-size:12px;color:#9f1239;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+h1{margin:2px 0;font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.1}.sub{font-size:15px;color:#6b7280}
+.stempel{width:72px;height:72px;border-radius:50%;border:3px solid #9f1239;color:#9f1239;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;transform:rotate(-8deg);flex:none}.stempel span{font-size:14px;margin-right:2px}
+.card{border:1px solid #d1d5db;border-radius:12px;padding:12px 14px;margin:14px 0}.card h4{margin:0 0 8px;color:#9f1239;font-size:15px}
+.namen{display:grid;grid-template-columns:2fr 1fr;gap:10px}.namen label{font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.08em}
+.namen input{width:100%;font-size:18px;padding:8px 10px;border:1.5px solid #cbd5e1;border-radius:8px;font-family:inherit}
+.hinweis{font-size:13px;color:#6b7280;margin:4px 0 6px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.chip{border:1px solid #e5e7eb;border-radius:9px;padding:8px 10px;font-size:14px;display:flex;align-items:center;gap:8px;cursor:pointer;background:#fff}
+.chip b{color:#9f1239;font-size:17px}.chip span{flex:1}.chip.st{border-style:dashed}
+.chip .stat{width:24px;height:24px;border-radius:50%;border:2px solid #cbd5e1;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;font-style:normal}
+.chip.ok{background:#ecfdf5;border-color:#6ee7b7}.chip.ok .stat{background:#059669;border-color:#059669}
+.merke{background:#fff1f2;border-radius:14px;padding:14px 16px;margin:14px 0;border-left:6px solid #9f1239}
+.merke .h{display:block;color:#9f1239;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;margin-bottom:6px}
+.wsp td{padding:3px 8px 3px 0;font-size:15px;vertical-align:top}
+.sek{margin:24px 0 4px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9f1239;display:flex;gap:8px;align-items:center}
+.sek:after{content:"";flex:1;height:1px;background:#9f1239;opacity:.4}
+.zeile{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px dotted #d1d5db}
+.rand{border-right:3px solid #9f1239;padding-right:12px;font-size:13px;color:#4b5563}.rand.st{border-right-style:dashed}
+.rand .nr{font-size:36px;font-weight:800;color:#9f1239;line-height:1}
+.niv{display:flex;gap:4px;margin:6px 0 2px}.niv i{width:11px;height:11px;border-radius:50%;border:1.5px solid #9f1239;display:block}.niv i.on{background:#9f1239}
+.min{color:#6b7280;margin-bottom:6px}
+.rk,.rt,.ra{border-radius:8px;padding:6px 8px;margin-top:6px;line-height:1.3}
+.rk{background:#ecfdf5;border:1px solid #a7f3d0}.rt{background:#fffbeb;border:1px solid #fde68a}.ra{background:#fef2f2;border:1px solid #fecaca}
+.rk>b:first-child,.rt>b:first-child,.ra>b:first-child{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.rk>b:first-child{color:#047857}.rt>b:first-child{color:#b45309}.ra>b:first-child{color:#b91c1c}
+h3{margin:0 0 10px;font-size:20px;line-height:1.3}
+table.g{border-collapse:separate;border-spacing:0;width:100%;border:1px solid #d1d5db;border-radius:10px;overflow:hidden;font-size:16px}
+table.g td,table.g th{border-right:1px solid #e5e7eb;border-bottom:1px solid #e5e7eb;padding:7px 5px;text-align:center}
+table.g tr>*:last-child{border-right:0}table.g tr:last-child>*{border-bottom:0}table.g th{background:#fff1f2;color:#4c0519}
+table.g th.l,table.g td.l{text-align:left;padding-left:10px;font-weight:500}
+.bx{width:44px;height:44px;border:2px solid #cbd5e1;border-radius:10px;background:#fff;font-weight:800;font-size:19px;font-family:inherit;color:#1f2937;cursor:pointer}
+.bx.sel{border-color:#9f1239;background:#9f1239;color:#fff;border-radius:50%}
+tr.no .bx.sel{background:#dc2626;border-color:#dc2626}tr.ok .bx.sel{background:#059669;border-color:#059669}
+.wortreihe{display:flex;align-items:center;gap:6px;margin-top:12px;font-weight:700;color:#9f1239;flex-wrap:wrap}
+.wb{width:38px;height:44px;border:2px solid #9f1239;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#1f2937}
+input.n,select.n{font-family:inherit;font-size:18px;padding:6px;border:2px solid #cbd5e1;border-radius:8px;width:100%;max-width:110px;text-align:center;background:#fff;color:#1f2937}
+select.n{max-width:190px;font-size:16px}
+textarea.frei{width:100%;font-family:inherit;font-size:17px;line-height:1.5;padding:8px 10px;border:2px solid #cbd5e1;border-radius:10px;background:repeating-linear-gradient(#fff 0 25px,#e5e7eb 25px 26px);resize:vertical}
+.starter{font-size:14px;color:#4b5563;margin-bottom:4px}
+.n.ok,.fld.ok{border-color:#059669!important;background-color:#ecfdf5}.n.no,.fld.no{border-color:#dc2626!important;background-color:#fef2f2}
+.reihe{border:2px solid transparent;border-radius:12px;padding:4px}
+.ritems{display:flex;flex-direction:column;gap:8px;margin-bottom:8px}
+.rk-item{display:flex;align-items:center;gap:10px;text-align:left;font-family:inherit;font-size:16px;padding:10px 12px;border:2px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer;color:#1f2937}
+.rk-item .rn{width:30px;height:30px;border-radius:50%;border:2px solid #cbd5e1;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800}
+.rk-item.on{border-color:#9f1239}.rk-item.on .rn{background:#9f1239;border-color:#9f1239;color:#fff}
+.quelle{border:2px solid #e5e7eb;border-radius:12px;padding:12px 14px;line-height:2;font-size:17px;background:#fffdf7}
+.mw{padding:2px 2px;border-radius:4px;cursor:pointer}.mw.on{background:#fde68a;box-shadow:0 0 0 2px #f59e0b inset}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.feld{border:1px solid #e5e7eb;border-radius:12px;padding:6px 8px;position:relative;background:#fff}.feld .bl{position:absolute;left:10px;top:6px;font-weight:800;color:#9f1239}
+.feld svg,svg.fig{display:block;width:100%;height:auto}
+.zeichnen{touch-action:none;cursor:crosshair;border-radius:10px;border:2px solid transparent}
+.fig .v{font:700 12px "DM Sans",system-ui;fill:#1f2937}.fig .g{font:700 14px "DM Sans",system-ui;fill:#9f1239}.fig .sl{font:700 11px "DM Sans",system-ui;fill:#6b7280}.fig .q{font:800 15px system-ui;fill:#dc2626}
+.pruef{display:flex;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+button.p{font-family:inherit;font-size:16px;font-weight:700;background:#9f1239;color:#fff;border:0;border-radius:10px;padding:10px 18px;cursor:pointer;min-height:44px}
+button.s{font-family:inherit;font-size:15px;background:#fff;color:#9f1239;border:2px solid #9f1239;border-radius:10px;padding:8px 14px;cursor:pointer}
+.fb{font-weight:700;font-size:16px}.fb.ok{color:#059669}.fb.no{color:#b45309}
+.selbst td{padding:6px 4px;font-size:16px}.selbst td.c{text-align:center;width:60px}.selbst input{width:24px;height:24px;accent-color:#9f1239}
+.abgabe{background:#9f1239;color:#fff;border-radius:14px;padding:16px;margin-top:22px}.abgabe h4{margin:0 0 6px;font-size:18px}.abgabe p{margin:0 0 10px;font-size:15px}
+.abgabe button{font-family:inherit;font-size:16px;font-weight:700;border-radius:10px;padding:11px 16px;border:0;cursor:pointer;margin:4px 8px 4px 0}
+.abgabe .pdf{background:#fff;color:#9f1239}.abgabe .weg{background:transparent;color:#fff;border:2px solid #fff}
+footer{margin-top:26px;font-size:12px;color:#6b7280;border-top:1px solid #e5e7eb;padding-top:8px}
+#geoBtn{position:fixed;right:18px;bottom:18px;z-index:50;background:#1f2937;color:#fff;border:0;border-radius:30px;padding:12px 18px;font-weight:700;font-size:16px;font-family:inherit;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#geo{position:fixed;left:0;top:0;z-index:40;width:340px;height:190px;transform-origin:170px 172px;display:none;touch-action:none}#geo.on{display:block}
+#geoCtl{position:fixed;right:18px;bottom:74px;z-index:50;display:none;gap:6px}#geoCtl.on{display:flex}
+#geoCtl button{font-weight:700;font-size:16px;font-family:inherit;border:0;border-radius:10px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.2);padding:10px 12px}
+@media (max-width:760px){.zeile{grid-template-columns:minmax(0,1fr)}.rand{border-right:0;border-bottom:3px solid #9f1239;padding:0 0 8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.rand .rk,.rand .rt,.rand .ra{margin:0}
+.chips{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:minmax(0,1fr)}}
+</style><script src="../../lib/jspdf.umd.min.js"></script><style>.band{background:repeating-linear-gradient(-45deg,#9f1239 0 12px,#fff 12px 17px,#e11d48 17px 29px,#fff 29px 34px)!important}.story{background:#4c0519;color:#fff;border-radius:14px;padding:14px 16px;margin:14px 0;font-size:17px;line-height:1.5}.story b.h{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#fda4af;margin-bottom:4px}.verd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}.verd>div{border:1.5px solid #d1d5db;border-radius:10px;padding:8px;text-align:center;font-size:14px;line-height:1.25}.xp{display:inline-block;background:#9f1239;color:#fff;border-radius:6px;padding:1px 7px;font-weight:800;font-size:13px}</style></head><body><div class="wrap"><div class="band"></div>
+<div class="kz"><div><div class="fach">Geschichte · Klasse 7 · Lernzeit</div><h1>Der Weihnachtsdieb</h1><div class="sub">Ein Mittelalter-Krimi: Wer hat den goldenen Becher von Burg Schneeberg gestohlen?</div></div><div class="stempel"><span style="font-size:34px;margin:0">🎄</span></div></div>
+<div class="card"><div class="namen"><div><label for="name">Name</label><input id="name" autocomplete="off"></div><div><label for="klasse">Klasse</label><input id="klasse" autocomplete="off" value="W7a"></div></div>
+<div class="hinweis">🔒 Alles bleibt nur auf diesem iPad. Wenn du den Tab schließt, ist alles gelöscht. Gib zuerst ab!</div></div>
+<div class="card"><h4>Mein Lernzeit-Pass <span style="font-weight:400;color:#6b7280;font-size:13px">– Haken kommt, wenn alles richtig ist</span></h4><div class="chips"><div class="chip" id="c1" onclick="document.getElementById('t1').scrollIntoView({behavior:'smooth'})"><b>1</b><span>Verdächtige &amp; Stände</span><i class="stat">✓</i></div><div class="chip" id="c2" onclick="document.getElementById('t2').scrollIntoView({behavior:'smooth'})"><b>2</b><span>Wahr oder erfunden?</span><i class="stat">✓</i></div><div class="chip" id="c3" onclick="document.getElementById('t3').scrollIntoView({behavior:'smooth'})"><b>3</b><span>Zeitstrahl</span><i class="stat">✓</i></div><div class="chip" id="c4" onclick="document.getElementById('t4').scrollIntoView({behavior:'smooth'})"><b>4</b><span>Verhör</span><i class="stat">✓</i></div><div class="chip" id="c5" onclick="document.getElementById('t5').scrollIntoView({behavior:'smooth'})"><b>5</b><span>Fall gelöst</span><i class="stat">✓</i></div><div class="chip st" id="c6" onclick="document.getElementById('t6').scrollIntoView({behavior:'smooth'})"><b>★</b><span>Eigenes Alibi</span><i class="stat">✓</i></div></div></div>
+<div class="story"><span class="deko"></span><b class="h">Der Fall · Burg Schneeberg, Heilige Nacht 1350</b>Der Burgherr feiert Weihnachten. Nach der Christmette ist sein <b>goldener Becher</b> weg! Sechs Personen waren in der Burg. Du bist Detektiv. Löse die 5 Akten und finde den Dieb.</div><div class="card"><h4>🔍 Verdächtigen-Tafel</h4><div class="verd"><div style=""><div style="font-size:26px">🛡️</div><b>Ritter Konrad</b><div style="font-size:12px;color:#6b7280;margin-top:.5mm">trägt Schwert und Kettenhemd</div></div><div style=""><div style="font-size:26px">👑</div><b>Edelfrau Mechthild</b><div style="font-size:12px;color:#6b7280;margin-top:.5mm">Schwester des Burgherrn, feines Kleid</div></div><div style=""><div style="font-size:26px">📿</div><b>Bruder Anselm</b><div style="font-size:12px;color:#6b7280;margin-top:.5mm">Mönch aus dem Kloster, braune Kutte</div></div><div style=""><div style="font-size:26px">🌾</div><b>Bauer Hans</b><div style="font-size:12px;color:#6b7280;margin-top:.5mm">lebt im Dorf unter der Burg</div></div><div style=""><div style="font-size:26px">💰</div><b>Kaufmann Jakob</b><div style="font-size:12px;color:#6b7280;margin-top:.5mm">kommt aus der Stadt, reich</div></div><div style=""><div style="font-size:26px">🎶</div><b>Spielmann Lutz</b><div style="font-size:12px;color:#6b7280;margin-top:.5mm">zieht mit seiner Laute umher</div></div></div></div><div class="card"><h4>Wortspeicher</h4><table class="wsp"><tr><td><b>das Alibi</b></td><td>Beweis: Ich war zur Tatzeit woanders.</td></tr><tr><td><b>die Christmette</b></td><td>Gottesdienst in der Heiligen Nacht</td></tr><tr><td><b>das fahrende Volk</b></td><td>Spielleute und Gaukler. Sie ziehen umher und gehören zu keinem Stand.</td></tr></table></div><div class="zeile task" id="t1" data-nr="1"><aside class="rand"><div class="nr">1</div><div class="niv"><i class="on"></i><i></i><i></i></div><div class="min">≈ 7 min</div><div class="rt"><b>Tipp</b>Kutte = Kleidung der Mönche.</div></aside><div><h3>Akte 1 · Ordne jeder Person ihren Stand zu.</h3><div class="feld" style="font-size:17px">🛡️ <b>Ritter Konrad</b> – <span style="color:#6b7280">trägt Schwert und Kettenhemd</span><br><select class="n fld" id="a1_0" data-t="wahl" data-l="IkFkZWwgKGvDpG1wZnQsIGhlcnJzY2h0KSI=" data-n="Ritter Konrad"><option value=""></option><option>Klerus (betet)</option><option>Adel (kämpft, herrscht)</option><option>Bauern (arbeiten auf dem Feld)</option><option>Bürger (Stadt, Handel)</option><option>fahrendes Volk</option></select></div><div class="feld" style="font-size:17px">👑 <b>Edelfrau Mechthild</b> – <span style="color:#6b7280">Schwester des Burgherrn, feines Kleid</span><br><select class="n fld" id="a1_1" data-t="wahl" data-l="IkFkZWwgKGvDpG1wZnQsIGhlcnJzY2h0KSI=" data-n="Edelfrau Mechthild"><option value=""></option><option>Klerus (betet)</option><option>Adel (kämpft, herrscht)</option><option>Bauern (arbeiten auf dem Feld)</option><option>Bürger (Stadt, Handel)</option><option>fahrendes Volk</option></select></div><div class="feld" style="font-size:17px">📿 <b>Bruder Anselm</b> – <span style="color:#6b7280">Mönch aus dem Kloster, braune Kutte</span><br><select class="n fld" id="a1_2" data-t="wahl" data-l="IktsZXJ1cyAoYmV0ZXQpIg==" data-n="Bruder Anselm"><option value=""></option><option>Klerus (betet)</option><option>Adel (kämpft, herrscht)</option><option>Bauern (arbeiten auf dem Feld)</option><option>Bürger (Stadt, Handel)</option><option>fahrendes Volk</option></select></div><div class="feld" style="font-size:17px">🌾 <b>Bauer Hans</b> – <span style="color:#6b7280">lebt im Dorf unter der Burg</span><br><select class="n fld" id="a1_3" data-t="wahl" data-l="IkJhdWVybiAoYXJiZWl0ZW4gYXVmIGRlbSBGZWxkKSI=" data-n="Bauer Hans"><option value=""></option><option>Klerus (betet)</option><option>Adel (kämpft, herrscht)</option><option>Bauern (arbeiten auf dem Feld)</option><option>Bürger (Stadt, Handel)</option><option>fahrendes Volk</option></select></div><div class="feld" style="font-size:17px">💰 <b>Kaufmann Jakob</b> – <span style="color:#6b7280">kommt aus der Stadt, reich</span><br><select class="n fld" id="a1_4" data-t="wahl" data-l="IkLDvHJnZXIgKFN0YWR0LCBIYW5kZWwpIg==" data-n="Kaufmann Jakob"><option value=""></option><option>Klerus (betet)</option><option>Adel (kämpft, herrscht)</option><option>Bauern (arbeiten auf dem Feld)</option><option>Bürger (Stadt, Handel)</option><option>fahrendes Volk</option></select></div><div class="feld" style="font-size:17px">🎶 <b>Spielmann Lutz</b> – <span style="color:#6b7280">zieht mit seiner Laute umher</span><br><select class="n fld" id="a1_5" data-t="wahl" data-l="ImZhaHJlbmRlcyBWb2xrIg==" data-n="Spielmann Lutz"><option value=""></option><option>Klerus (betet)</option><option>Adel (kämpft, herrscht)</option><option>Bauern (arbeiten auf dem Feld)</option><option>Bürger (Stadt, Handel)</option><option>fahrendes Volk</option></select></div><div class="card" style="background:#fff1f2">Der Wächter sagt: „Der Dieb trug <b>kein Schwert</b>, <b>kein feines Kleid</b> und <b>keine Kutte</b>.“ → Streiche alle vom <b>Adel</b> und vom <b>Klerus</b> durch.</div><div class="pruef"><button class="p" onclick="pruefe('1')">Prüfen</button><span class="fb" id="fb1"></span></div></div></div><div class="zeile task" id="t2" data-nr="2"><aside class="rand"><div class="nr">2</div><div class="niv"><i class="on"></i><i></i><i></i></div><div class="min">≈ 7 min</div><div class="rk"><b>✓ Kontrolle</b>Das Lösungswort ist ein Musikinstrument.</div></aside><div><h3>Akte 2 · Wahr oder erfunden? Tippe den Buchstaben an.</h3><table class="g"><tr><th></th><th>wahr</th><th>erfunden</th></tr><tr class="fld" id="a2r0" data-t="raster" data-l="MA==" data-n="Karl der Große wurde am Weihnachtstag im Jahr 800 zum Kaiser gekrönt." data-wort="a2"><th class="l">Karl der Große wurde am Weihnachtstag im Jahr 800 zum Kaiser gekrönt.</th><td><button class="bx" data-c="0" onclick="tippe(this)">L</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">K</button></td></tr><tr class="fld" id="a2r1" data-t="raster" data-l="MQ==" data-n="Im Mittelalter hatte jede Familie einen Weihnachtsbaum." data-wort="a2"><th class="l">Im Mittelalter hatte jede Familie einen Weihnachtsbaum.</th><td><button class="bx" data-c="0" onclick="tippe(this)">R</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">A</button></td></tr><tr class="fld" id="a2r2" data-t="raster" data-l="MA==" data-n="Franz von Assisi baute 1223 eine Krippe mit echtem Ochs und Esel auf." data-wort="a2"><th class="l">Franz von Assisi baute 1223 eine Krippe mit echtem Ochs und Esel auf.</th><td><button class="bx" data-c="0" onclick="tippe(this)">U</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">O</button></td></tr><tr class="fld" id="a2r3" data-t="raster" data-l="MQ==" data-n="Auf jeder Burg hing ein Adventskranz." data-wort="a2"><th class="l">Auf jeder Burg hing ein Adventskranz.</th><td><button class="bx" data-c="0" onclick="tippe(this)">S</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">T</button></td></tr><tr class="fld" id="a2r4" data-t="raster" data-l="MA==" data-n="In der Heiligen Nacht gingen viele Menschen zur Christmette." data-wort="a2"><th class="l">In der Heiligen Nacht gingen viele Menschen zur Christmette.</th><td><button class="bx" data-c="0" onclick="tippe(this)">E</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">I</button></td></tr></table><div class="wortreihe">Lösungswort:<span class="wb" id="a2w0"></span><span class="wb" id="a2w1"></span><span class="wb" id="a2w2"></span><span class="wb" id="a2w3"></span><span class="wb" id="a2w4"></span></div><div class="card" style="background:#fff1f2">Neue Spur: In der Halle liegt eine <b>gerissene Saite</b>! Wer hat ein Instrument mit Saiten? Ist er der Dieb? Prüfe es im Verhör.</div><div class="pruef"><button class="p" onclick="pruefe('2')">Prüfen</button><span class="fb" id="fb2"></span></div></div></div><div class="zeile task" id="t3" data-nr="3"><aside class="rand"><div class="nr">3</div><div class="niv"><i class="on"></i><i class="on"></i><i></i></div><div class="min">≈ 8 min</div><div class="rt"><b>Tipp</b>Kleinste Jahreszahl zuerst.</div></aside><div><h3>Akte 3 · Ordne die Ereignisse nach der Zeit.</h3><div class="fld reihe" id="a3" data-t="reihe" data-l="WyI4MDA6IEthcmwgZGVyIEdyb8OfZSB3aXJkIGFuIFdlaWhuYWNodGVuIHp1bSBLYWlzZXIgZ2VrcsO2bnQuIiwgIjEyMjM6IEZyYW56IHZvbiBBc3Npc2kgYmF1dCBkaWUgZXJzdGUgS3JpcHBlIG1pdCBlY2h0ZW4gVGllcmVuLiIsICIxMzUwOiBVbnNlciBLcmltaTogV2VpaG5hY2h0ZW4gYXVmIEJ1cmcgU2NobmVlYmVyZy4iLCAiMTQxOTogRnJlaWJ1cmc6IELDpGNrZXIgc2NobcO8Y2tlbiBlaW5lbiBCYXVtIOKAkyBkZXIgZXJzdGUgYmVrYW5udGUgV2VpaG5hY2h0c2JhdW0uIiwgIjE0OTI6IEtvbHVtYnVzIGtvbW10IG5hY2ggQW1lcmlrYS4gRXJzdCBkYW5hY2gga29tbWVuIEthcnRvZmZlbG4gdW5kIEtha2FvIG5hY2ggRXVyb3BhLiIsICIxODM5OiBJbiBIYW1idXJnIGjDpG5ndCBkZXIgZXJzdGUgQWR2ZW50c2tyYW56LiJd" data-n="Zeitstrahl"><div class="hinweis">Tippe die Karten von früh nach spät an. Falsch getippt? „Neu“ drücken.</div><div class="ritems"><button class="rk-item" data-v="1492: Kolumbus kommt nach Amerika. Erst danach kommen Kartoffeln und Kakao nach Europa." onclick="reiheTipp(this)"><span class="rn"></span>1492: Kolumbus kommt nach Amerika. Erst danach kommen Kartoffeln und Kakao nach Europa.</button><button class="rk-item" data-v="800: Karl der Große wird an Weihnachten zum Kaiser gekrönt." onclick="reiheTipp(this)"><span class="rn"></span>800: Karl der Große wird an Weihnachten zum Kaiser gekrönt.</button><button class="rk-item" data-v="1839: In Hamburg hängt der erste Adventskranz." onclick="reiheTipp(this)"><span class="rn"></span>1839: In Hamburg hängt der erste Adventskranz.</button><button class="rk-item" data-v="1419: Freiburg: Bäcker schmücken einen Baum – der erste bekannte Weihnachtsbaum." onclick="reiheTipp(this)"><span class="rn"></span>1419: Freiburg: Bäcker schmücken einen Baum – der erste bekannte Weihnachtsbaum.</button><button class="rk-item" data-v="1223: Franz von Assisi baut die erste Krippe mit echten Tieren." onclick="reiheTipp(this)"><span class="rn"></span>1223: Franz von Assisi baut die erste Krippe mit echten Tieren.</button><button class="rk-item" data-v="1350: Unser Krimi: Weihnachten auf Burg Schneeberg." onclick="reiheTipp(this)"><span class="rn"></span>1350: Unser Krimi: Weihnachten auf Burg Schneeberg.</button></div><button class="s" onclick="reiheNeu('a3')">↺ Neu</button></div><div class="pruef"><button class="p" onclick="pruefe('3')">Prüfen</button><span class="fb" id="fb3"></span></div></div></div><div class="merke"><span class="h">Merke · Zeitfehler finden</span><p>Der Krimi spielt <b>1350</b>. Alles, was erst später kam, gab es auf der Burg noch nicht. Wer davon erzählt, lügt: ein <b>Zeitfehler</b>.</p></div><div class="zeile task" id="t4" data-nr="4"><aside class="rand"><div class="nr">4</div><div class="niv"><i class="on"></i><i class="on"></i><i></i></div><div class="min">≈ 10 min</div><div class="rt"><b>Tipp</b>Was kam erst nach 1492 nach Europa?</div><div class="ra"><b>Achtung</b>Pfeffer und Zimt gab es im Mittelalter schon – durch Fernhändler.</div></aside><div><h3>Akte 4 · Verhör: Finde die Zeitfehler in den Alibis.</h3><div class="feld"><b>🌾 Bauer Hans sagt:</b><div class="hinweis">Tippe jeden Zeitfehler an (oder keinen).</div><div class="fld quelle" id="a4_0" data-t="mark" data-l="W10=" data-n="Alibi Bauer Hans"><span class="mw" data-i="0" onclick="markTipp(this)">Ich</span> <span class="mw" data-i="1" onclick="markTipp(this)">war</span> <span class="mw" data-i="2" onclick="markTipp(this)">im</span> <span class="mw" data-i="3" onclick="markTipp(this)">Stall</span>. <span class="mw" data-i="5" onclick="markTipp(this)">Ich</span> <span class="mw" data-i="6" onclick="markTipp(this)">habe</span> <span class="mw" data-i="7" onclick="markTipp(this)">die</span> <span class="mw" data-i="8" onclick="markTipp(this)">Kuh</span> <span class="mw" data-i="9" onclick="markTipp(this)">gemolken</span> <span class="mw" data-i="10" onclick="markTipp(this)">und</span> <span class="mw" data-i="11" onclick="markTipp(this)">Heu</span> <span class="mw" data-i="12" onclick="markTipp(this)">geholt</span>. <span class="mw" data-i="14" onclick="markTipp(this)">Um</span> <span class="mw" data-i="15" onclick="markTipp(this)">Mitternacht</span> <span class="mw" data-i="16" onclick="markTipp(this)">war</span> <span class="mw" data-i="17" onclick="markTipp(this)">ich</span> <span class="mw" data-i="18" onclick="markTipp(this)">in</span> <span class="mw" data-i="19" onclick="markTipp(this)">der</span> <span class="mw" data-i="20" onclick="markTipp(this)">Christmette</span> <span class="mw" data-i="21" onclick="markTipp(this)">in</span> <span class="mw" data-i="22" onclick="markTipp(this)">der</span> <span class="mw" data-i="23" onclick="markTipp(this)">Kapelle</span>.</div></div><div class="feld"><b>💰 Kaufmann Jakob sagt:</b><div class="hinweis">Tippe jeden Zeitfehler an (oder keinen).</div><div class="fld quelle" id="a4_1" data-t="mark" data-l="WzE4LCAyMV0=" data-n="Alibi Kaufmann Jakob"><span class="mw" data-i="0" onclick="markTipp(this)">Ich</span> <span class="mw" data-i="1" onclick="markTipp(this)">habe</span> <span class="mw" data-i="2" onclick="markTipp(this)">auf</span> <span class="mw" data-i="3" onclick="markTipp(this)">dem</span> <span class="mw" data-i="4" onclick="markTipp(this)">Markt</span> <span class="mw" data-i="5" onclick="markTipp(this)">Pfeffer</span> <span class="mw" data-i="6" onclick="markTipp(this)">und</span> <span class="mw" data-i="7" onclick="markTipp(this)">Zimt</span> <span class="mw" data-i="8" onclick="markTipp(this)">verkauft</span>. <span class="mw" data-i="10" onclick="markTipp(this)">Am</span> <span class="mw" data-i="11" onclick="markTipp(this)">Abend</span> <span class="mw" data-i="12" onclick="markTipp(this)">habe</span> <span class="mw" data-i="13" onclick="markTipp(this)">ich</span> <span class="mw" data-i="14" onclick="markTipp(this)">in</span> <span class="mw" data-i="15" onclick="markTipp(this)">meinem</span> <span class="mw" data-i="16" onclick="markTipp(this)">Haus</span> <span class="mw" data-i="17" onclick="markTipp(this)">heißen</span> <span class="mw" data-i="18" onclick="markTipp(this)">Kakao</span> <span class="mw" data-i="19" onclick="markTipp(this)">getrunken</span> <span class="mw" data-i="20" onclick="markTipp(this)">und</span> <span class="mw" data-i="21" onclick="markTipp(this)">Kartoffeln</span> <span class="mw" data-i="22" onclick="markTipp(this)">gegessen</span>.</div></div><div class="feld"><b>🎶 Spielmann Lutz sagt:</b><div class="hinweis">Tippe jeden Zeitfehler an (oder keinen).</div><div class="fld quelle" id="a4_2" data-t="mark" data-l="W10=" data-n="Alibi Spielmann Lutz"><span class="mw" data-i="0" onclick="markTipp(this)">Ich</span> <span class="mw" data-i="1" onclick="markTipp(this)">habe</span> <span class="mw" data-i="2" onclick="markTipp(this)">in</span> <span class="mw" data-i="3" onclick="markTipp(this)">der</span> <span class="mw" data-i="4" onclick="markTipp(this)">Halle</span> <span class="mw" data-i="5" onclick="markTipp(this)">auf</span> <span class="mw" data-i="6" onclick="markTipp(this)">meiner</span> <span class="mw" data-i="7" onclick="markTipp(this)">Laute</span> <span class="mw" data-i="8" onclick="markTipp(this)">gespielt</span>. <span class="mw" data-i="10" onclick="markTipp(this)">Dabei</span> <span class="mw" data-i="11" onclick="markTipp(this)">ist</span> <span class="mw" data-i="12" onclick="markTipp(this)">eine</span> <span class="mw" data-i="13" onclick="markTipp(this)">Saite</span> <span class="mw" data-i="14" onclick="markTipp(this)">gerissen</span>. <span class="mw" data-i="16" onclick="markTipp(this)">Um</span> <span class="mw" data-i="17" onclick="markTipp(this)">Mitternacht</span> <span class="mw" data-i="18" onclick="markTipp(this)">habe</span> <span class="mw" data-i="19" onclick="markTipp(this)">ich</span> <span class="mw" data-i="20" onclick="markTipp(this)">in</span> <span class="mw" data-i="21" onclick="markTipp(this)">der</span> <span class="mw" data-i="22" onclick="markTipp(this)">Christmette</span> <span class="mw" data-i="23" onclick="markTipp(this)">gesungen</span>.</div></div><div class="card" style="background:#fff1f2">Die gerissene Saite? Lutz erklärt sie selbst – und Bruder Anselm hat ihn in der Christmette gesehen. <b>Eine falsche Spur!</b></div><div class="pruef"><button class="p" onclick="pruefe('4')">Prüfen</button><span class="fb" id="fb4"></span></div></div></div><div class="zeile task" id="t5" data-nr="5"><aside class="rand"><div class="nr">5</div><div class="niv"><i class="on"></i><i class="on"></i><i></i></div><div class="min">≈ 6 min</div></aside><div><h3>Akte 5 · Löse den Fall und begründe.</h3><p>Wer ist der Dieb? <select class="n fld" id="a5_t" data-t="wahl" data-l="IkthdWZtYW5uIEpha29iIg==" data-n="Taeter"><option value=""></option><option>Ritter Konrad</option><option>Edelfrau Mechthild</option><option>Bruder Anselm</option><option>Bauer Hans</option><option>Kaufmann Jakob</option><option>Spielmann Lutz</option></select></p><div class="starter">Satzanfang: <i>Der Dieb ist …, weil …</i></div><textarea class="fld frei" id="a5_b" data-t="frei" data-n="Begruendung" rows="3"></textarea><div class="pruef"><button class="p" onclick="pruefe('5')">Prüfen</button><span class="fb" id="fb5"></span></div></div></div><div class="zeile task" id="t6" data-nr="★"><aside class="rand st"><div class="nr">★</div><div class="niv"><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="min">≈ 7 min</div></aside><div><h3>Zusatz · Erfinde ein Alibi mit einem versteckten Zeitfehler.</h3><div class="starter">Satzanfang: <i>Ich war in der Heiligen Nacht …</i></div><textarea class="fld frei" id="a6" data-t="frei" data-n="Eigenes Alibi mit Zeitfehler" rows="4"></textarea></div></div><div class="story"><span class="deko"></span><b class="h">🔍 Fall gelöst?</b>Mach das PDF und zeige es der Lehrkraft. Dann bekommst du die Urkunde <b>Meisterdetektiv/in</b>.</div>
+<div class="card selbst"><h4>Das kann ich jetzt</h4><table style="width:100%"><tr><td></td><td class="c">😟</td><td class="c">🙂</td><td class="c">😎</td></tr><tr><td>Ich kann die Stände im Mittelalter nennen.</td><td class="c"><input type="radio" name="se0" value="0"></td><td class="c"><input type="radio" name="se0" value="1"></td><td class="c"><input type="radio" name="se0" value="2"></td></tr><tr><td>Ich kann Ereignisse auf einem Zeitstrahl ordnen.</td><td class="c"><input type="radio" name="se1" value="0"></td><td class="c"><input type="radio" name="se1" value="1"></td><td class="c"><input type="radio" name="se1" value="2"></td></tr><tr><td>Ich erkenne, was es im Mittelalter noch nicht gab.</td><td class="c"><input type="radio" name="se2" value="0"></td><td class="c"><input type="radio" name="se2" value="1"></td><td class="c"><input type="radio" name="se2" value="2"></td></tr><tr><td>Ich kann meine Lösung begründen.</td><td class="c"><input type="radio" name="se3" value="0"></td><td class="c"><input type="radio" name="se3" value="1"></td><td class="c"><input type="radio" name="se3" value="2"></td></tr></table></div>
+<div class="abgabe"><h4>Fertig? So gibst du ab:</h4><p>1. Tippe auf „PDF erstellen“. 2. Lade das PDF in IServ bei <b>Aufgaben</b> hoch. 3. Tippe auf „Alles löschen“, damit das iPad für das nächste Kind frei ist.</p>
+<button class="pdf" onclick="abgabe()">📄 PDF erstellen</button><button class="weg" id="wegBtn" onclick="loeschen()">🗑 Alles löschen</button><div id="abMsg" style="margin-top:6px;font-weight:700"></div></div>
+<footer>CC BY-SA 4.0 · Erstellt mit KI-Unterstützung, redaktionell geprüft von der Lehrkraft. Grafiken: selbst programmierte SVG-Zeichnungen (keine KI-Bilder), sofern nicht als „KI-generiert“ markiert. Keine Daten werden gesendet oder gespeichert.</footer></div><script>const META={"titel": "Der Weihnachtsdieb", "woche": "🎄", "datei": "G7_Weihnachten_Krimi", "key": "lz-G7_Weihnachten_Krimi"};
+const $ = id => document.getElementById(id);
+const L = el => { try { return JSON.parse(decodeURIComponent(escape(atob(el.dataset.l)))); } catch(e) { return null; } };
+const zahl = v => { const m = String(v||"").replace(",",".").match(/-?\d+(\.\d+)?/); return m ? parseFloat(m[0]) : NaN; };
+const norm = s => String(s||"").toLowerCase().replace(/[.,;:!?"„“'()]/g,"").replace(/\s+/g," ").trim();
+let st = {x:{}, ok:{}, tries:{}};
+
+function speichern(){
+  const f = {}; document.querySelectorAll("input.n,select.n,textarea.frei,#name,#klasse").forEach(e => f[e.id] = e.value);
+  document.querySelectorAll('.selbst input:checked').forEach(e => f[e.name] = e.value);
+  try { sessionStorage.setItem(META.key, JSON.stringify({f, st})); } catch(e) {}
+}
+function laden(){
+  let d; try { d = JSON.parse(sessionStorage.getItem(META.key) || "null"); } catch(e) {}
+  if (!d) return; st = Object.assign({x:{}, ok:{}, tries:{}}, d.st || {});
+  for (const [k, v] of Object.entries(d.f || {})) { const e = $(k); if (e) e.value = v; else { const r = document.querySelector(`input[name="${k}"][value="${v}"]`); if (r) r.checked = true; } }
+  for (const [id, v] of Object.entries(st.x)) { const e = $(id); if (!e) continue;
+    if (e.dataset.t === "raster") rasterZeig(e, v); else if (e.dataset.t === "reihe") reiheZeig(e, v);
+    else if (e.dataset.t === "mark") markZeig(e, v); else if (e.dataset.t === "zeichnen") zeichneZeig(e, v); }
+  for (const t of Object.keys(st.ok)) if (st.ok[t] && $("c"+t)) $("c"+t).classList.add("ok");
+}
+document.addEventListener("input", speichern); document.addEventListener("change", speichern);
+
+// Raster
+function rasterZeig(tr, c){
+  tr.querySelectorAll(".bx").forEach(b => b.classList.toggle("sel", +b.dataset.c === c));
+  const w = tr.dataset.wort, i = [...tr.parentElement.querySelectorAll("tr.fld")].indexOf(tr);
+  const b = tr.querySelector(`.bx[data-c="${c}"]`); if (w && $(w+"w"+i)) $(w+"w"+i).textContent = b ? b.textContent : "";
+}
+function tippe(b){ const tr = b.closest("tr"); st.x[tr.id] = +b.dataset.c; tr.classList.remove("ok","no"); rasterZeig(tr, +b.dataset.c); speichern(); }
+// Reihe
+function reiheZeig(el, arr){ el.querySelectorAll(".rk-item").forEach(b => { const i = arr.indexOf(b.dataset.v); b.classList.toggle("on", i >= 0); b.querySelector(".rn").textContent = i >= 0 ? i+1 : ""; }); }
+function reiheTipp(b){ const el = b.closest(".reihe"); const a = st.x[el.id] || []; if (!a.includes(b.dataset.v)) a.push(b.dataset.v); st.x[el.id] = a; el.classList.remove("ok","no"); reiheZeig(el, a); speichern(); }
+function reiheNeu(id){ st.x[id] = []; $(id).classList.remove("ok","no"); reiheZeig($(id), []); speichern(); }
+// Markieren
+function markZeig(el, arr){ el.querySelectorAll(".mw").forEach(s => s.classList.toggle("on", arr.includes(+s.dataset.i))); }
+function markTipp(s){ const el = s.closest(".quelle"); let a = st.x[el.id] || []; const i = +s.dataset.i; a = a.includes(i) ? a.filter(x => x !== i) : a.concat(i); st.x[el.id] = a; el.classList.remove("ok","no"); markZeig(el, a); speichern(); }
+// Zeichnen
+function zeichneZeig(s, a){
+  const sx = +s.dataset.sx, sy = +s.dataset.sy, R = +s.dataset.r, x = sx + R*Math.cos(a*Math.PI/180), y = sy - R*Math.sin(a*Math.PI/180);
+  const l = s.querySelector(".zl2"), h = s.querySelector(".zh"); l.setAttribute("x2", x); l.setAttribute("y2", y); h.setAttribute("cx", x); h.setAttribute("cy", y); h.setAttribute("r", 10);
+}
+document.querySelectorAll("svg.zeichnen").forEach(s => {
+  let down = false;
+  const zu = ev => { const p = s.createSVGPoint(); p.x = ev.clientX; p.y = ev.clientY; const q = p.matrixTransform(s.getScreenCTM().inverse());
+    let a = Math.atan2(-(q.y - +s.dataset.sy), q.x - +s.dataset.sx) * 180/Math.PI; if (a < 0) a += 360; st.x[s.id] = a; s.classList.remove("ok","no"); zeichneZeig(s, a); };
+  s.addEventListener("pointerdown", e => { down = true; s.setPointerCapture(e.pointerId); zu(e); e.preventDefault(); });
+  s.addEventListener("pointermove", e => { if (down) zu(e); });
+  s.addEventListener("pointerup", () => { down = false; speichern(); });
+});
+
+// Prüfen
+function wert(el){ const t = el.dataset.t;
+  if (t === "num" || t === "wahl" || t === "text" || t === "frei") return el.value;
+  return st.x[el.id]; }
+function richtig(el){ const t = el.dataset.t, l = L(el), v = wert(el);
+  if (t === "num") return Math.abs(zahl(v) - l[0]) <= l[1];
+  if (t === "wahl") return v === l;
+  if (t === "text") return l.some(x => norm(x) === norm(v));
+  if (t === "raster") return v === l;
+  if (t === "reihe") return Array.isArray(v) && v.length === l.length && v.every((x, i) => x === l[i]);
+  if (t === "mark") return Array.isArray(v) && v.length === l.length && l.every(i => v.includes(i));
+  if (t === "zeichnen") return v !== undefined && Math.abs(((v - l[0] + 540) % 360) - 180) <= l[1];
+  return null; }
+function pruefe(task){
+  let r = 0, n = 0;
+  $("t"+task).querySelectorAll(".fld").forEach(el => { if (el.dataset.t === "frei") return; n++; const ok = richtig(el); if (ok) r++;
+    el.classList.remove("ok","no"); if (wert(el) !== undefined && wert(el) !== "" || el.dataset.t !== "raster") el.classList.add(ok ? "ok" : "no"); });
+  st.tries[task] = (st.tries[task] || 0) + 1;
+  const fb = $("fb"+task), alles = r === n;
+  fb.className = "fb " + (alles ? "ok" : "no");
+  fb.textContent = alles ? "✓ Super, alles richtig!" : `${r} von ${n} richtig. Schau dir die roten Felder noch einmal an.`;
+  if (alles && !st.ok[task]) st.ok[task] = st.tries[task];
+  if ($("c"+task)) $("c"+task).classList.toggle("ok", !!st.ok[task]); speichern();
+  return [r, n];
+}
+
+// Abgabe
+function gr(s){ return String(s).replace(/α/g,"alpha").replace(/β/g,"beta").replace(/γ/g,"gamma").replace(/δ/g,"delta").replace(/★/g,"*").replace(/→/g,"->").replace(/[„“]/g,'"'); }
+function anzeige(el){ const t = el.dataset.t, v = wert(el);
+  if (t === "raster") { const b = el.querySelector(`.bx[data-c="${v}"]`); return b ? b.textContent : "–"; }
+  if (t === "reihe") return (v && v.length) ? v.map((x, i) => `${i+1}. ${x}`).join("  ") : "–";
+  if (t === "mark") return (v && v.length) ? v.map(i => el.querySelector(`.mw[data-i="${i}"]`).textContent).join(", ") : "–";
+  if (t === "zeichnen") return v === undefined ? "–" : Math.round(v) + "°";
+  return v || "–"; }
+function abgabe(){
+  const name = $("name").value.trim();
+  if (!name) { $("abMsg").textContent = "Bitte schreibe zuerst oben deinen Namen hin."; $("name").scrollIntoView({behavior:"smooth", block:"center"}); return; }
+  $("abMsg").textContent = "";
+  const z = [["h", `${META.titel} · Weihnachts-Lernzeit · Abgabe`], ["t", `Name: ${name}    Klasse: ${$("klasse").value}    Datum: ${new Date().toLocaleDateString("de-DE")}`], ["l"]];
+  let fertig = 0, gesamt = 0;
+  document.querySelectorAll(".task").forEach(task => { const id = task.id.slice(1); const pr = task.querySelector(".pruef");
+    let kopf = `${task.dataset.nr} ${task.querySelector("h3").textContent}`;
+    if (pr) { gesamt++; const [r, n] = pruefe(id); if (r === n) fertig++;
+      kopf += st.ok[id] ? `  (alles richtig, im ${st.ok[id]}. Versuch)` : `  (${r} von ${n} richtig)`; }
+    z.push(["b", kopf]);
+    task.querySelectorAll(".fld").forEach(el => { const ok = el.dataset.t === "frei" ? "" : (richtig(el) ? "  [richtig]" : "  [falsch]"); z.push(["t", `${el.dataset.n}: ${anzeige(el)}${ok}`]); });
+  });
+  z.push(["l"]); z.push(["b", "Das kann ich jetzt"]);
+  const sm = ["noch nicht", "mit Hilfe", "sicher"];
+  document.querySelectorAll(".selbst tr").forEach((tr, i) => { if (i === 0) return; const c = tr.querySelector("input:checked"); z.push(["t", `${tr.cells[0].textContent}  ->  ${c ? sm[+c.value] : "–"}`]); });
+  z.push(["l"]); z.push(["t", `Lernzeit-Pass: ${fertig} von ${gesamt} Aufgaben komplett richtig.`]);
+  if (!window.jspdf) { $("abMsg").textContent = "PDF geht hier nicht. Bitte die Seite über den QR-Code öffnen."; return; }
+  const doc = new window.jspdf.jsPDF({unit:"mm", format:"a4"}); let y = 18;
+  const ak = getComputedStyle(document.querySelector(".band")).backgroundColor.match(/\d+/g).map(Number);
+  doc.setFillColor(...ak); doc.rect(0,0,210,6,"F");
+  z.forEach(([k, t0]) => { const t = gr(t0 || "");
+    if (y > 280) { doc.addPage(); y = 18; }
+    if (k === "h") { doc.setFont("helvetica","bold"); doc.setFontSize(16); doc.setTextColor(...ak); doc.splitTextToSize(t, 180).forEach(s => { doc.text(s, 15, y); y += 7; }); y += 1; }
+    else if (k === "b") { doc.setFont("helvetica","bold"); doc.setFontSize(11.5); doc.setTextColor(31,41,55); y += 2; doc.splitTextToSize(t, 180).forEach(s => { doc.text(s, 15, y); y += 5.5; }); }
+    else if (k === "t") { doc.setFont("helvetica","normal"); doc.setFontSize(10.5); doc.setTextColor(31,41,55); doc.splitTextToSize(t, 175).forEach(s => { if (y > 285) { doc.addPage(); y = 18; } doc.text(s, 18, y); y += 5.2; }); }
+    else { doc.setDrawColor(200); doc.line(15, y, 195, y); y += 5; } });
+  doc.setFontSize(7.5); doc.setTextColor(120); doc.text("Erstellt auf dem iPad. Keine Daten wurden gesendet. Arbeitsblatt mit KI-Unterstützung erstellt, von der Lehrkraft geprüft.", 15, 292);
+  doc.save(`${META.datei}_${name.replace(/[^A-Za-zÄÖÜäöüß0-9]+/g,"_")}.pdf`);
+}
+function loeschen(){
+  const b = $("wegBtn"); if (!b.dataset.sicher) { b.dataset.sicher = 1; b.textContent = "Sicher? Nochmal tippen"; setTimeout(() => { delete b.dataset.sicher; b.textContent = "🗑 Alles löschen"; }, 4000); return; }
+  try { sessionStorage.removeItem(META.key); } catch(e) {} location.reload();
+}
+// Geodreieck
+const geo = $("geo"); let gx = 40, gy = 160, gr0 = 0;
+function geoSet(){ if (geo) geo.style.transform = `translate(${gx}px, ${gy}px) rotate(${gr0}deg)`; }
+function geoToggle(){ geo.classList.toggle("on"); $("geoCtl").classList.toggle("on"); geoSet(); }
+function geoRot(d){ gr0 += d; geoSet(); }
+if (geo) { let mode = null, sx, sy, ox, oy;
+  geo.addEventListener("pointerdown", e => { geo.setPointerCapture(e.pointerId); mode = e.target.id === "geoRotH" ? "rot" : "move"; sx = e.clientX; sy = e.clientY; ox = gx; oy = gy; e.preventDefault(); });
+  geo.addEventListener("pointermove", e => { if (!mode) return; if (mode === "move") { gx = ox + e.clientX - sx; gy = oy + e.clientY - sy; } else { gr0 = Math.atan2(e.clientY - (gy+172), e.clientX - (gx+170)) * 180/Math.PI + 90; } geoSet(); });
+  geo.addEventListener("pointerup", () => mode = null); }
+laden();
+</script></body></html>
