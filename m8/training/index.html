@@ -1,0 +1,125 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trainer: Prismen</title><style>
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"DM Sans",system-ui,-apple-system,sans-serif;color:#1f2937;background:#f3f6f6;font-size:17px;line-height:1.4}
+.wrap{max-width:940px;margin:0 auto;background:#fff;min-height:100vh;padding:0 22px 40px;box-shadow:0 0 30px rgba(0,0,0,.06)}
+.band{height:14px;background:#0f766e;margin:0 -22px}
+.kz{display:flex;justify-content:space-between;align-items:flex-end;padding:18px 0 12px;border-bottom:1px solid #d1d5db;gap:12px}
+.fach{font-size:12px;color:#0f766e;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+h1{margin:2px 0;font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.1}.sub{font-size:15px;color:#6b7280}
+.stempel{width:72px;height:72px;border-radius:50%;border:3px solid #0f766e;color:#0f766e;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;transform:rotate(-8deg);flex:none}.stempel span{font-size:14px;margin-right:2px}
+.card{border:1px solid #d1d5db;border-radius:12px;padding:12px 14px;margin:14px 0}.card h4{margin:0 0 8px;color:#0f766e;font-size:15px}
+.namen{display:grid;grid-template-columns:2fr 1fr;gap:10px}.namen label{font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.08em}
+.namen input{width:100%;font-size:18px;padding:8px 10px;border:1.5px solid #cbd5e1;border-radius:8px;font-family:inherit}
+.hinweis{font-size:13px;color:#6b7280;margin:4px 0 6px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.chip{border:1px solid #e5e7eb;border-radius:9px;padding:8px 10px;font-size:14px;display:flex;align-items:center;gap:8px;cursor:pointer;background:#fff}
+.chip b{color:#0f766e;font-size:17px}.chip span{flex:1}.chip.st{border-style:dashed}
+.chip .stat{width:24px;height:24px;border-radius:50%;border:2px solid #cbd5e1;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;font-style:normal}
+.chip.ok{background:#ecfdf5;border-color:#6ee7b7}.chip.ok .stat{background:#059669;border-color:#059669}
+.merke{background:#f0fdfa;border-radius:14px;padding:14px 16px;margin:14px 0;border-left:6px solid #0f766e}
+.merke .h{display:block;color:#0f766e;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;margin-bottom:6px}
+.wsp td{padding:3px 8px 3px 0;font-size:15px;vertical-align:top}
+.sek{margin:24px 0 4px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;display:flex;gap:8px;align-items:center}
+.sek:after{content:"";flex:1;height:1px;background:#0f766e;opacity:.4}
+.zeile{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px dotted #d1d5db}
+.rand{border-right:3px solid #0f766e;padding-right:12px;font-size:13px;color:#4b5563}.rand.st{border-right-style:dashed}
+.rand .nr{font-size:36px;font-weight:800;color:#0f766e;line-height:1}
+.niv{display:flex;gap:4px;margin:6px 0 2px}.niv i{width:11px;height:11px;border-radius:50%;border:1.5px solid #0f766e;display:block}.niv i.on{background:#0f766e}
+.min{color:#6b7280;margin-bottom:6px}
+.rk,.rt,.ra{border-radius:8px;padding:6px 8px;margin-top:6px;line-height:1.3}
+.rk{background:#ecfdf5;border:1px solid #a7f3d0}.rt{background:#fffbeb;border:1px solid #fde68a}.ra{background:#fef2f2;border:1px solid #fecaca}
+.rk>b:first-child,.rt>b:first-child,.ra>b:first-child{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.rk>b:first-child{color:#047857}.rt>b:first-child{color:#b45309}.ra>b:first-child{color:#b91c1c}
+h3{margin:0 0 10px;font-size:20px;line-height:1.3}
+table.g{border-collapse:separate;border-spacing:0;width:100%;border:1px solid #d1d5db;border-radius:10px;overflow:hidden;font-size:16px}
+table.g td,table.g th{border-right:1px solid #e5e7eb;border-bottom:1px solid #e5e7eb;padding:7px 5px;text-align:center}
+table.g tr>*:last-child{border-right:0}table.g tr:last-child>*{border-bottom:0}table.g th{background:#f0fdfa;color:#134e4a}
+table.g th.l,table.g td.l{text-align:left;padding-left:10px;font-weight:500}
+.bx{width:44px;height:44px;border:2px solid #cbd5e1;border-radius:10px;background:#fff;font-weight:800;font-size:19px;font-family:inherit;color:#1f2937;cursor:pointer}
+.bx.sel{border-color:#0f766e;background:#0f766e;color:#fff;border-radius:50%}
+tr.no .bx.sel{background:#dc2626;border-color:#dc2626}tr.ok .bx.sel{background:#059669;border-color:#059669}
+.wortreihe{display:flex;align-items:center;gap:6px;margin-top:12px;font-weight:700;color:#0f766e;flex-wrap:wrap}
+.wb{width:38px;height:44px;border:2px solid #0f766e;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#1f2937}
+input.n,select.n{font-family:inherit;font-size:18px;padding:6px;border:2px solid #cbd5e1;border-radius:8px;width:100%;max-width:110px;text-align:center;background:#fff;color:#1f2937}
+select.n{max-width:190px;font-size:16px}
+textarea.frei{width:100%;font-family:inherit;font-size:17px;line-height:1.5;padding:8px 10px;border:2px solid #cbd5e1;border-radius:10px;background:repeating-linear-gradient(#fff 0 25px,#e5e7eb 25px 26px);resize:vertical}
+.starter{font-size:14px;color:#4b5563;margin-bottom:4px}
+.n.ok,.fld.ok{border-color:#059669!important;background-color:#ecfdf5}.n.no,.fld.no{border-color:#dc2626!important;background-color:#fef2f2}
+.reihe{border:2px solid transparent;border-radius:12px;padding:4px}
+.ritems{display:flex;flex-direction:column;gap:8px;margin-bottom:8px}
+.rk-item{display:flex;align-items:center;gap:10px;text-align:left;font-family:inherit;font-size:16px;padding:10px 12px;border:2px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer;color:#1f2937}
+.rk-item .rn{width:30px;height:30px;border-radius:50%;border:2px solid #cbd5e1;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800}
+.rk-item.on{border-color:#0f766e}.rk-item.on .rn{background:#0f766e;border-color:#0f766e;color:#fff}
+.quelle{border:2px solid #e5e7eb;border-radius:12px;padding:12px 14px;line-height:2;font-size:17px;background:#fffdf7}
+.mw{padding:2px 2px;border-radius:4px;cursor:pointer}.mw.on{background:#fde68a;box-shadow:0 0 0 2px #f59e0b inset}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.feld{border:1px solid #e5e7eb;border-radius:12px;padding:6px 8px;position:relative;background:#fff}.feld .bl{position:absolute;left:10px;top:6px;font-weight:800;color:#0f766e}
+.feld svg,svg.fig{display:block;width:100%;height:auto}
+.zeichnen{touch-action:none;cursor:crosshair;border-radius:10px;border:2px solid transparent}
+.fig .v{font:700 12px "DM Sans",system-ui;fill:#1f2937}.fig .g{font:700 14px "DM Sans",system-ui;fill:#0f766e}.fig .sl{font:700 11px "DM Sans",system-ui;fill:#6b7280}.fig .q{font:800 15px system-ui;fill:#dc2626}
+.pruef{display:flex;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+button.p{font-family:inherit;font-size:16px;font-weight:700;background:#0f766e;color:#fff;border:0;border-radius:10px;padding:10px 18px;cursor:pointer;min-height:44px}
+button.s{font-family:inherit;font-size:15px;background:#fff;color:#0f766e;border:2px solid #0f766e;border-radius:10px;padding:8px 14px;cursor:pointer}
+.fb{font-weight:700;font-size:16px}.fb.ok{color:#059669}.fb.no{color:#b45309}
+.selbst td{padding:6px 4px;font-size:16px}.selbst td.c{text-align:center;width:60px}.selbst input{width:24px;height:24px;accent-color:#0f766e}
+.abgabe{background:#0f766e;color:#fff;border-radius:14px;padding:16px;margin-top:22px}.abgabe h4{margin:0 0 6px;font-size:18px}.abgabe p{margin:0 0 10px;font-size:15px}
+.abgabe button{font-family:inherit;font-size:16px;font-weight:700;border-radius:10px;padding:11px 16px;border:0;cursor:pointer;margin:4px 8px 4px 0}
+.abgabe .pdf{background:#fff;color:#0f766e}.abgabe .weg{background:transparent;color:#fff;border:2px solid #fff}
+footer{margin-top:26px;font-size:12px;color:#6b7280;border-top:1px solid #e5e7eb;padding-top:8px}
+#geoBtn{position:fixed;right:18px;bottom:18px;z-index:50;background:#1f2937;color:#fff;border:0;border-radius:30px;padding:12px 18px;font-weight:700;font-size:16px;font-family:inherit;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#geo{position:fixed;left:0;top:0;z-index:40;width:340px;height:190px;transform-origin:170px 172px;display:none;touch-action:none}#geo.on{display:block}
+#geoCtl{position:fixed;right:18px;bottom:74px;z-index:50;display:none;gap:6px}#geoCtl.on{display:flex}
+#geoCtl button{font-weight:700;font-size:16px;font-family:inherit;border:0;border-radius:10px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.2);padding:10px 12px}
+@media (max-width:760px){.zeile{grid-template-columns:minmax(0,1fr)}.rand{border-right:0;border-bottom:3px solid #0f766e;padding:0 0 8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.rand .rk,.rand .rt,.rand .ra{margin:0}
+.chips{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:minmax(0,1fr)}}
+.formel{background:#fff;border-radius:8px;text-align:center;font-size:22px;font-weight:800;color:#0f766e;padding:8px;margin-top:8px}
+.nurpdf{display:none}.auf{line-height:2.6}.fig .s{font:800 12.5px system-ui;fill:#dc2626}td input.n{display:inline-block}
+.auf select.n{width:auto;min-width:84px}.task>div{overflow-x:auto}.zeichnen{border-color:#e5e7eb!important}.zeichnen.ok{border-color:#059669!important}.zeichnen.no{border-color:#dc2626!important}
+.merke{overflow-x:auto}
+.zk{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0;align-items:center;font-size:15px}.zk button{min-width:44px;min-height:44px;border:2px solid #0f766e;color:#0f766e;background:#fff;border-radius:10px;font-size:20px;font-weight:800}
+.zk b{min-width:62px;text-align:center}svg.zirkel{touch-action:none;border:2px solid #e5e7eb;border-radius:12px;background:#fff}
+@media (max-width:760px){.grid2,.zwei{grid-template-columns:minmax(0,1fr)!important}}.tw{display:flex;flex-wrap:wrap;gap:8px}#wahl h4{margin:18px 0 8px;color:#0f766e;font-size:16px}button.s{min-height:48px;font-weight:700}.an{background:#0f766e!important;color:#fff!important}
+#fr{font-size:30px;font-weight:700;text-align:center;line-height:1.35;margin:18px 0}#fr b{color:#0f766e}#fr svg{display:block;margin:0 auto}#fr div{font-size:20px}#aw{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;font-size:22px;font-weight:700}#aw input{font-size:28px;max-width:170px;min-height:58px}#aw .gross{font-size:19px;min-height:56px;padding:8px 18px}#aw button:disabled{opacity:1}
+#rk{min-height:64px;text-align:center;font-size:19px;margin:14px 0;border-radius:12px;padding:10px}#rk.ok{background:#ecfdf5;color:#047857;font-weight:800}#rk.no{background:#fffbeb;color:#92400e}.voll{width:100%;font-size:19px!important;min-height:56px}.bar{height:10px;background:#e5e7eb;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:#059669}</style></head><body><div class="wrap"><div class="band"></div><div class="kz"><div><div class="fach">Mathematik · Klasse 8 · Trainer</div><h1>Prismen</h1><div class="sub">Immer neue Aufgaben. Passt zu Schnittpunkt 8G, Kapitel 5.</div></div></div>
+<section id="wahlS"><h4 style="margin:16px 0 8px;color:#0f766e;font-size:16px">Wie lange?</h4><div class="tw"><button class="s an" data-m="10">10 Aufgaben</button><button class="s" data-m="20">20 Aufgaben</button><button class="s" data-m="0">3 Minuten</button></div><div id="wahl"></div></section>
+<section id="spiel"><p id="st" style="font-weight:700;color:#4b5563"></p><div class="bar"><i id="ba"></i></div><div id="fr"></div><div id="aw"></div><div id="rk" aria-live="polite"></div><button class="p voll" id="ok">Prüfen</button><button class="p voll" id="weiter">Weiter</button><p style="text-align:center"><button class="s" id="ab">Abbrechen</button></p></section>
+<section id="fertig" style="text-align:center"><div class="card" style="font-size:20px;padding:26px"><div id="erg"></div><p id="lob"></p><p class="hinweis">Zeige das Ergebnis deiner Lehrkraft.</p></div><button class="p voll" id="noch">Noch einmal</button><p><button class="s" id="zurueck">Anderes Thema</button></p></section>
+<footer>CC BY-SA 4.0 · Erstellt mit KI-Unterstützung, redaktionell geprüft von der Lehrkraft. Grafiken: selbst programmierte SVG-Zeichnungen (keine KI-Bilder). Alle Aufgaben entstehen zufällig, sie stammen nicht aus dem Buch. Keine Daten werden gesendet oder gespeichert.</footer></div><script>
+const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),w=a=>a[Math.floor(Math.random()*a.length)],t=n=>String(n).replace(/\B(?=(\d{3})+$)/g,"\u00a0");
+const z=(f,l,h,e="")=>({f,l:[l],n:[""],h,e}),c0=(f,o,k,h)=>({f,o,k,h});
+
+const G=()=>w([5,6,8,10,12,14,15,20,24,25,30]);
+const T=[
+["Grundfläche","Flächen",()=>{const k=r(0,2);if(k===0){const a=r(3,12),b=r(3,9);return z(`Rechteck: a = ${a} cm, b = ${b} cm. Wie groß ist G?`,a*b,"G = a · b","cm²")}if(k===1){const g=2*r(2,8),h=r(3,11);return z(`Dreieck: g = ${g} cm, h = ${h} cm. Wie groß ist G?`,g*h/2,"G = g · h : 2","cm²")}const c=r(2,6),a=c+2*r(1,4),h=r(3,8);return z(`Trapez: a = ${a} cm, c = ${c} cm, h = ${h} cm. Wie groß ist G?`,(a+c)*h/2,"G = (a + c) · h : 2","cm²")}],
+["Mantel","Flächen",()=>{const a=r(3,8),b=r(3,8),c=r(Math.abs(a-b)+1,a+b-1),h=r(3,10);return z(`Dreiecksprisma: Die Grundfläche hat die Seiten ${a} cm, ${b} cm und ${c} cm. h = ${h} cm.<br>Wie groß ist M?`,(a+b+c)*h,`u = ${a} + ${b} + ${c} = ${a+b+c}. Dann M = u · h.`,"cm²")}],
+["Oberfläche","Flächen",()=>{const g=G(),m=10*r(6,30);return z(`G = ${g} cm², M = ${m} cm². Wie groß ist O?`,2*g+m,"O = 2 · G + M","cm²")}],
+["Volumen","Volumen",()=>{const g=G(),h=r(3,12);return z(`G = ${g} cm², h = ${h} cm. Wie groß ist V?`,g*h,"V = G · h","cm³")}],
+["Rückwärts","Volumen",()=>{const g=G(),h=r(3,12);return w([0,1])?z(`V = ${g*h} cm³, G = ${g} cm². Wie groß ist h?`,h,"h = V : G","cm"):z(`V = ${g*h} cm³, h = ${h} cm. Wie groß ist G?`,g,"G = V : h","cm²")}],
+["Einheiten","Volumen",()=>{const n=r(2,9);return w([()=>z(`${n} l = ▢ ml`,n*1000,"1 l = 1000 ml","ml"),()=>z(`${n} dm³ = ▢ l`,n,"1 dm³ = 1 l","l"),()=>z(`${t(n*1000)} cm³ = ▢ l`,n,"1000 cm³ = 1 l","l"),()=>z(`${n} m³ = ▢ l`,n*1000,"1 m³ = 1000 l","l"),()=>z(`${n*50} ml = ▢ cm³`,n*50,"1 ml = 1 cm³","cm³"),()=>z(`${n},5 l = ▢ cm³`,n*1000+500,"1 l = 1000 cm³","cm³")])()}],
+["Ecken, Kanten, Flächen","Körper",()=>{const n=r(3,8),x=["Dreiecks","Vierecks","Fünfecks","Sechsecks","Siebenecks","Achtecks"][n-3],k=r(0,2);return z(`Wie viele <b>${["Ecken","Kanten","Flächen"][k]}</b> hat ein ${x}prisma?`,[2*n,3*n,n+2][k],[`2 · ${n}`,`3 · ${n}`,`${n} Seitenflächen plus Grundfläche und Deckfläche`][k])}],
+["Welche Formel?","Körper",()=>{const L=[["Wie viel Wasser passt in das Becken?",0],["Wie viel Sand passt in die Kiste?",0],["Wie viel Luft ist im Zelt?",0],["Wie viel Papier brauchst du, um alles einzupacken?",1],["Der ganze Holzklotz wird lackiert.",1],["Eine Säule wird nur rundherum gestrichen.",2],["Ein Etikett geht einmal um die Dose mit sechs Ecken.",2]],x=w(L);return c0(x[0]+"<br>Was berechnest du?",["Volumen V","Oberfläche O","Mantel M"],x[1],["Volumen: Was passt hinein?","Oberfläche: alle Flächen zusammen","Mantel: nur die Seiten rundherum"][x[1]])}]];
+const $=i=>document.getElementById(i);let q=[],wieder=[],nr=0,ok=0,erst=true,akt=null,gen=null,name="",modus=10,ende=0,uhr=0,serie=0,best=0,zu=false;
+const zahl=v=>{v=v.trim().replace(/[\s\u00a0]/g,"").replace(",",".");return /^-?\d+(\.\d+)?$/.test(v)?+v:NaN};
+$("wahl").innerHTML=[...new Set(T.map(x=>x[1]))].map(g=>`<h4>${g}</h4><div class="tw">${T.map((x,i)=>x[1]===g?`<button class="s" data-i="${i}">${x[0]}</button>`:"").join("")}</div>`).join("")+`<h4>Alles</h4><div class="tw"><button class="s" data-i="-1">Bunt gemischt</button></div>`;
+document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{modus=+b.dataset.m;document.querySelectorAll("[data-m]").forEach(x=>x.classList.toggle("an",x===b))});
+document.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{const i=+b.dataset.i;name=b.textContent;gen=i<0?()=>w(T)[2]():T[i][2];start()});
+function zeigSeite(s){["wahlS","spiel","fertig"].forEach(x=>$(x).style.display=x===s?"":"none")}
+function start(){nr=ok=serie=best=0;wieder=[];zeigSeite("spiel");clearInterval(uhr);if(!modus){ende=Date.now()+180000;uhr=setInterval(tick,250)}neu()}
+function tick(){const s=Math.max(0,Math.ceil((ende-Date.now())/1000));stand(s);if(!s&&!zu)schluss()}
+function stand(s){if(s===undefined)s=Math.max(0,Math.ceil((ende-Date.now())/1000));$("st").textContent=name+" · "+(modus?`Aufgabe ${Math.min(nr,modus)} von ${modus}`:`noch ${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`)+` · ${ok} richtig`;$("ba").style.width=(modus?100*(nr-1)/modus:100*(180-s)/180)+"%"}
+let letzte="";
+function neu(){if(modus?nr>=modus:Date.now()>=ende)return schluss();nr++;zu=false;
+ if(wieder.length&&(wieder[0].bei<=nr||(modus&&nr===modus)))akt=wieder.shift().a;else{let i=0;do{akt=gen()}while(akt.f===letzte&&i++<20)}
+ letzte=akt.f;stand();$("fr").innerHTML=akt.f+(akt.o||akt.f.includes("▢")||akt.f.includes("?")?"":" =");$("rk").textContent="";$("rk").className="";$("weiter").style.display="none";
+ if(akt.o){$("aw").innerHTML=akt.o.map((x,i)=>`<button class="s gross" data-o="${i}">${x}</button>`).join("");$("aw").querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>pruef(+b.dataset.o));$("ok").style.display="none"}
+ else{$("aw").innerHTML=akt.l.map((_,i)=>`${akt.n[i]?`<span>${akt.n[i]}</span>`:""}<input class="n" id="e${i}" inputmode="decimal" autocomplete="off" aria-label="${akt.n[i]||"Ergebnis"}">`).join("")+(akt.e?`<span>${akt.e}</span>`:"");$("ok").style.display="";$("e0").focus()}}
+function pruef(k){if(zu)return;let gut;if(akt.o)gut=k===akt.k;else{const v=akt.l.map((_,i)=>zahl($("e"+i).value));if(v.some(isNaN)){$("rk").className="no";$("rk").textContent="Bitte gib eine Zahl ein.";return}gut=v.every((x,i)=>Math.abs(x-akt.l[i])<1e-9)}
+ zu=true;if(gut){ok++;serie++;best=Math.max(best,serie);$("rk").className="ok";$("rk").textContent=serie>2?`Richtig! ${serie} hintereinander!`:"Richtig!"}
+ else{serie=0;wieder.push({a:akt,bei:nr+3});$("rk").className="no";$("rk").innerHTML=`Noch nicht. Richtig ist: <b>${akt.o?akt.o[akt.k]:akt.l.map((x,i)=>(akt.n[i]?akt.n[i]+" ":"")+t(x)).join(" ")+(akt.e?" "+akt.e:"")}</b><br>${akt.h}`}
+ if(akt.o)$("aw").querySelectorAll("button").forEach((b,i)=>{b.disabled=true;if(i===akt.k)b.classList.add("an")});else akt.l.forEach((_,i)=>$("e"+i).readOnly=true);
+ stand();$("ok").style.display="none";$("weiter").style.display="";$("weiter").focus()}
+function schluss(){clearInterval(uhr);zeigSeite("fertig");const g=zu?nr:nr-1,p=g>0?ok/g:0;$("erg").innerHTML=`<b style="font-size:40px">${ok} von ${g}</b><br>${name}<br>Längste Serie: ${best}`;$("lob").textContent=p>=.9?"Stark! Das sitzt. Nimm ein neues Thema.":p>=.6?"Gut! Übe das Thema noch einmal.":"Bleib dran. Schau ins Infoblatt und übe noch einmal."}
+$("ok").onclick=()=>pruef();$("weiter").onclick=()=>neu();$("noch").onclick=start;$("ab").onclick=$("zurueck").onclick=()=>{clearInterval(uhr);zeigSeite("wahlS")};
+$("aw").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.tagName==="INPUT"){e.preventDefault();e.stopPropagation();const n=e.target.id==="e0"&&$("e1");n&&!n.value?n.focus():pruef()}});
+zeigSeite("wahlS");
+</script></body></html>

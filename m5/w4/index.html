@@ -1,0 +1,239 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teilen wie ein Profi · Woche 4</title><style>
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"DM Sans",system-ui,-apple-system,sans-serif;color:#1f2937;background:#f3f6f6;font-size:17px;line-height:1.4}
+.wrap{max-width:940px;margin:0 auto;background:#fff;min-height:100vh;padding:0 22px 40px;box-shadow:0 0 30px rgba(0,0,0,.06)}
+.band{height:14px;background:#0f766e;margin:0 -22px}
+.kz{display:flex;justify-content:space-between;align-items:flex-end;padding:18px 0 12px;border-bottom:1px solid #d1d5db;gap:12px}
+.fach{font-size:12px;color:#0f766e;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+h1{margin:2px 0;font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.1}.sub{font-size:15px;color:#6b7280}
+.stempel{width:72px;height:72px;border-radius:50%;border:3px solid #0f766e;color:#0f766e;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;transform:rotate(-8deg);flex:none}.stempel span{font-size:14px;margin-right:2px}
+.card{border:1px solid #d1d5db;border-radius:12px;padding:12px 14px;margin:14px 0}.card h4{margin:0 0 8px;color:#0f766e;font-size:15px}
+.namen{display:grid;grid-template-columns:2fr 1fr;gap:10px}.namen label{font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.08em}
+.namen input{width:100%;font-size:18px;padding:8px 10px;border:1.5px solid #cbd5e1;border-radius:8px;font-family:inherit}
+.hinweis{font-size:13px;color:#6b7280;margin:4px 0 6px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.chip{border:1px solid #e5e7eb;border-radius:9px;padding:8px 10px;font-size:14px;display:flex;align-items:center;gap:8px;cursor:pointer;background:#fff}
+.chip b{color:#0f766e;font-size:17px}.chip span{flex:1}.chip.st{border-style:dashed}
+.chip .stat{width:24px;height:24px;border-radius:50%;border:2px solid #cbd5e1;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;font-style:normal}
+.chip.ok{background:#ecfdf5;border-color:#6ee7b7}.chip.ok .stat{background:#059669;border-color:#059669}
+.merke{background:#f0fdfa;border-radius:14px;padding:14px 16px;margin:14px 0;border-left:6px solid #0f766e}
+.merke .h{display:block;color:#0f766e;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;margin-bottom:6px}
+.wsp td{padding:3px 8px 3px 0;font-size:15px;vertical-align:top}
+.sek{margin:24px 0 4px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#0f766e;display:flex;gap:8px;align-items:center}
+.sek:after{content:"";flex:1;height:1px;background:#0f766e;opacity:.4}
+.zeile{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px dotted #d1d5db}
+.rand{border-right:3px solid #0f766e;padding-right:12px;font-size:13px;color:#4b5563}.rand.st{border-right-style:dashed}
+.rand .nr{font-size:36px;font-weight:800;color:#0f766e;line-height:1}
+.niv{display:flex;gap:4px;margin:6px 0 2px}.niv i{width:11px;height:11px;border-radius:50%;border:1.5px solid #0f766e;display:block}.niv i.on{background:#0f766e}
+.min{color:#6b7280;margin-bottom:6px}
+.rk,.rt,.ra{border-radius:8px;padding:6px 8px;margin-top:6px;line-height:1.3}
+.rk{background:#ecfdf5;border:1px solid #a7f3d0}.rt{background:#fffbeb;border:1px solid #fde68a}.ra{background:#fef2f2;border:1px solid #fecaca}
+.rk>b:first-child,.rt>b:first-child,.ra>b:first-child{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.rk>b:first-child{color:#047857}.rt>b:first-child{color:#b45309}.ra>b:first-child{color:#b91c1c}
+h3{margin:0 0 10px;font-size:20px;line-height:1.3}
+table.g{border-collapse:separate;border-spacing:0;width:100%;border:1px solid #d1d5db;border-radius:10px;overflow:hidden;font-size:16px}
+table.g td,table.g th{border-right:1px solid #e5e7eb;border-bottom:1px solid #e5e7eb;padding:7px 5px;text-align:center}
+table.g tr>*:last-child{border-right:0}table.g tr:last-child>*{border-bottom:0}table.g th{background:#f0fdfa;color:#134e4a}
+table.g th.l,table.g td.l{text-align:left;padding-left:10px;font-weight:500}
+.bx{width:44px;height:44px;border:2px solid #cbd5e1;border-radius:10px;background:#fff;font-weight:800;font-size:19px;font-family:inherit;color:#1f2937;cursor:pointer}
+.bx.sel{border-color:#0f766e;background:#0f766e;color:#fff;border-radius:50%}
+tr.no .bx.sel{background:#dc2626;border-color:#dc2626}tr.ok .bx.sel{background:#059669;border-color:#059669}
+.wortreihe{display:flex;align-items:center;gap:6px;margin-top:12px;font-weight:700;color:#0f766e;flex-wrap:wrap}
+.wb{width:38px;height:44px;border:2px solid #0f766e;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#1f2937}
+input.n,select.n{font-family:inherit;font-size:18px;padding:6px;border:2px solid #cbd5e1;border-radius:8px;width:100%;max-width:110px;text-align:center;background:#fff;color:#1f2937}
+select.n{max-width:190px;font-size:16px}
+textarea.frei{width:100%;font-family:inherit;font-size:17px;line-height:1.5;padding:8px 10px;border:2px solid #cbd5e1;border-radius:10px;background:repeating-linear-gradient(#fff 0 25px,#e5e7eb 25px 26px);resize:vertical}
+.starter{font-size:14px;color:#4b5563;margin-bottom:4px}
+.n.ok,.fld.ok{border-color:#059669!important;background-color:#ecfdf5}.n.no,.fld.no{border-color:#dc2626!important;background-color:#fef2f2}
+.reihe{border:2px solid transparent;border-radius:12px;padding:4px}
+.ritems{display:flex;flex-direction:column;gap:8px;margin-bottom:8px}
+.rk-item{display:flex;align-items:center;gap:10px;text-align:left;font-family:inherit;font-size:16px;padding:10px 12px;border:2px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer;color:#1f2937}
+.rk-item .rn{width:30px;height:30px;border-radius:50%;border:2px solid #cbd5e1;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800}
+.rk-item.on{border-color:#0f766e}.rk-item.on .rn{background:#0f766e;border-color:#0f766e;color:#fff}
+.quelle{border:2px solid #e5e7eb;border-radius:12px;padding:12px 14px;line-height:2;font-size:17px;background:#fffdf7}
+.mw{padding:2px 2px;border-radius:4px;cursor:pointer}.mw.on{background:#fde68a;box-shadow:0 0 0 2px #f59e0b inset}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.feld{border:1px solid #e5e7eb;border-radius:12px;padding:6px 8px;position:relative;background:#fff}.feld .bl{position:absolute;left:10px;top:6px;font-weight:800;color:#0f766e}
+.feld svg,svg.fig{display:block;width:100%;height:auto}
+.zeichnen{touch-action:none;cursor:crosshair;border-radius:10px;border:2px solid transparent}
+.fig .v{font:700 12px "DM Sans",system-ui;fill:#1f2937}.fig .g{font:700 14px "DM Sans",system-ui;fill:#0f766e}.fig .sl{font:700 11px "DM Sans",system-ui;fill:#6b7280}.fig .q{font:800 15px system-ui;fill:#dc2626}
+.pruef{display:flex;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+button.p{font-family:inherit;font-size:16px;font-weight:700;background:#0f766e;color:#fff;border:0;border-radius:10px;padding:10px 18px;cursor:pointer;min-height:44px}
+button.s{font-family:inherit;font-size:15px;background:#fff;color:#0f766e;border:2px solid #0f766e;border-radius:10px;padding:8px 14px;cursor:pointer}
+.fb{font-weight:700;font-size:16px}.fb.ok{color:#059669}.fb.no{color:#b45309}
+.selbst td{padding:6px 4px;font-size:16px}.selbst td.c{text-align:center;width:60px}.selbst input{width:24px;height:24px;accent-color:#0f766e}
+.abgabe{background:#0f766e;color:#fff;border-radius:14px;padding:16px;margin-top:22px}.abgabe h4{margin:0 0 6px;font-size:18px}.abgabe p{margin:0 0 10px;font-size:15px}
+.abgabe button{font-family:inherit;font-size:16px;font-weight:700;border-radius:10px;padding:11px 16px;border:0;cursor:pointer;margin:4px 8px 4px 0}
+.abgabe .pdf{background:#fff;color:#0f766e}.abgabe .weg{background:transparent;color:#fff;border:2px solid #fff}
+footer{margin-top:26px;font-size:12px;color:#6b7280;border-top:1px solid #e5e7eb;padding-top:8px}
+#geoBtn{position:fixed;right:18px;bottom:18px;z-index:50;background:#1f2937;color:#fff;border:0;border-radius:30px;padding:12px 18px;font-weight:700;font-size:16px;font-family:inherit;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#geo{position:fixed;left:0;top:0;z-index:40;width:340px;height:190px;transform-origin:170px 172px;display:none;touch-action:none}#geo.on{display:block}
+#geoCtl{position:fixed;right:18px;bottom:74px;z-index:50;display:none;gap:6px}#geoCtl.on{display:flex}
+#geoCtl button{font-weight:700;font-size:16px;font-family:inherit;border:0;border-radius:10px;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.2);padding:10px 12px}
+@media (max-width:760px){.zeile{grid-template-columns:minmax(0,1fr)}.rand{border-right:0;border-bottom:3px solid #0f766e;padding:0 0 8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.rand .rk,.rand .rt,.rand .ra{margin:0}
+.chips{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:minmax(0,1fr)}}
+.formel{background:#fff;border-radius:8px;text-align:center;font-size:22px;font-weight:800;color:#0f766e;padding:8px;margin-top:8px}
+.nurpdf{display:none}.auf{line-height:2.6}.fig .s{font:800 12.5px system-ui;fill:#dc2626}td input.n{display:inline-block}
+.auf select.n{width:auto;min-width:84px}.task>div{overflow-x:auto}.zeichnen{border-color:#e5e7eb!important}.zeichnen.ok{border-color:#059669!important}.zeichnen.no{border-color:#dc2626!important}
+.merke{overflow-x:auto}
+.zk{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0;align-items:center;font-size:15px}.zk button{min-width:44px;min-height:44px;border:2px solid #0f766e;color:#0f766e;background:#fff;border-radius:10px;font-size:20px;font-weight:800}
+.zk b{min-width:62px;text-align:center}svg.zirkel{touch-action:none;border:2px solid #e5e7eb;border-radius:12px;background:#fff}
+@media (max-width:760px){.grid2,.zwei{grid-template-columns:minmax(0,1fr)!important}}</style><script src="../../lib/jspdf.umd.min.js"></script></head><body><div class="wrap"><div class="band"></div>
+<div class="kz"><div><div class="fach">Mathematik · Klasse 5 · Lernzeit</div><h1>Teilen wie ein Profi</h1><div class="sub">Umkehraufgabe · Teilen mit Rest · schriftlich teilen</div></div><div class="stempel"><span>W</span>4</div></div>
+<div class="card"><div class="namen"><div><label for="name">Name</label><input id="name" autocomplete="off"></div><div><label for="klasse">Klasse</label><input id="klasse" autocomplete="off" value="W5a"></div></div>
+<div class="hinweis">🔒 Alles bleibt nur auf diesem iPad. Wenn du den Tab schließt, ist alles gelöscht. Gib zuerst ab!</div></div>
+<div class="card"><h4>Mein Lernzeit-Pass <span style="font-weight:400;color:#6b7280;font-size:13px">– Haken kommt, wenn alles richtig ist</span></h4><div class="chips"><div class="chip" id="c1" onclick="document.getElementById('t1').scrollIntoView({behavior:'smooth'})"><b>1</b><span>Umkehraufgabe</span><i class="stat">✓</i></div><div class="chip" id="c2" onclick="document.getElementById('t2').scrollIntoView({behavior:'smooth'})"><b>2</b><span>Fachwörter</span><i class="stat">✓</i></div><div class="chip" id="c3" onclick="document.getElementById('t3').scrollIntoView({behavior:'smooth'})"><b>3</b><span>Mit Nullen</span><i class="stat">✓</i></div><div class="chip" id="c4" onclick="document.getElementById('t4').scrollIntoView({behavior:'smooth'})"><b>4</b><span>Mit Rest</span><i class="stat">✓</i></div><div class="chip" id="c5" onclick="document.getElementById('t5').scrollIntoView({behavior:'smooth'})"><b>5</b><span>Probe</span><i class="stat">✓</i></div><div class="chip" id="c6" onclick="document.getElementById('t6').scrollIntoView({behavior:'smooth'})"><b>6</b><span>Schriftlich</span><i class="stat">✓</i></div><div class="chip" id="c7" onclick="document.getElementById('t7').scrollIntoView({behavior:'smooth'})"><b>7</b><span>Sachaufgaben</span><i class="stat">✓</i></div><div class="chip st" id="c8" onclick="document.getElementById('t8').scrollIntoView({behavior:'smooth'})"><b>★</b><span>Schriftlich mit Rest</span><i class="stat">✓</i></div></div></div>
+<div class="zeile task" id="t1" data-nr="1"><aside class="rand"><div class="nr">1</div><div class="niv"><i class="on"></i><i></i><i></i></div><div class="min">≈ 8 min</div><div class="rt"><b>Tipp</b>56 : 8 = 7, denn 7 · 8 = 56.</div><div class="rk"><b>✓ Kontrolle</b>Alle Ergebnisse von „:“ zusammen: 63.</div></aside><div><h3>Teile. Prüfe mit der Malaufgabe.</h3><div class="auf zeilen"><div>56 : 8 = <input class="n fld" id="u0" data-t="num" data-l="WzcsIDBd" data-n="56 : 8" inputmode="decimal" autocomplete="off" style="max-width:80px">, denn <input class="n fld" id="v0" data-t="num" data-l="WzcsIDBd" data-n="Probe 56 : 8" inputmode="decimal" autocomplete="off" style="max-width:80px"> · 8 = 56</div><div>42 : 6 = <input class="n fld" id="u1" data-t="num" data-l="WzcsIDBd" data-n="42 : 6" inputmode="decimal" autocomplete="off" style="max-width:80px">, denn <input class="n fld" id="v1" data-t="num" data-l="WzcsIDBd" data-n="Probe 42 : 6" inputmode="decimal" autocomplete="off" style="max-width:80px"> · 6 = 42</div><div>63 : 9 = <input class="n fld" id="u2" data-t="num" data-l="WzcsIDBd" data-n="63 : 9" inputmode="decimal" autocomplete="off" style="max-width:80px">, denn <input class="n fld" id="v2" data-t="num" data-l="WzcsIDBd" data-n="Probe 63 : 9" inputmode="decimal" autocomplete="off" style="max-width:80px"> · 9 = 63</div><div>32 : 4 = <input class="n fld" id="u3" data-t="num" data-l="WzgsIDBd" data-n="32 : 4" inputmode="decimal" autocomplete="off" style="max-width:80px">, denn <input class="n fld" id="v3" data-t="num" data-l="WzgsIDBd" data-n="Probe 32 : 4" inputmode="decimal" autocomplete="off" style="max-width:80px"> · 4 = 32</div><div>54 : 6 = <input class="n fld" id="u4" data-t="num" data-l="WzksIDBd" data-n="54 : 6" inputmode="decimal" autocomplete="off" style="max-width:80px">, denn <input class="n fld" id="v4" data-t="num" data-l="WzksIDBd" data-n="Probe 54 : 6" inputmode="decimal" autocomplete="off" style="max-width:80px"> · 6 = 54</div><div>49 : 7 = <input class="n fld" id="u5" data-t="num" data-l="WzcsIDBd" data-n="49 : 7" inputmode="decimal" autocomplete="off" style="max-width:80px">, denn <input class="n fld" id="v5" data-t="num" data-l="WzcsIDBd" data-n="Probe 49 : 7" inputmode="decimal" autocomplete="off" style="max-width:80px"> · 7 = 49</div><div>72 : 8 = <input class="n fld" id="u6" data-t="num" data-l="WzksIDBd" data-n="72 : 8" inputmode="decimal" autocomplete="off" style="max-width:80px">, denn <input class="n fld" id="v6" data-t="num" data-l="WzksIDBd" data-n="Probe 72 : 8" inputmode="decimal" autocomplete="off" style="max-width:80px"> · 8 = 72</div><div>45 : 5 = <input class="n fld" id="u7" data-t="num" data-l="WzksIDBd" data-n="45 : 5" inputmode="decimal" autocomplete="off" style="max-width:80px">, denn <input class="n fld" id="v7" data-t="num" data-l="WzksIDBd" data-n="Probe 45 : 5" inputmode="decimal" autocomplete="off" style="max-width:80px"> · 5 = 45</div></div><div class="pruef"><button class="p" onclick="pruefe('1')">Prüfen</button><span class="fb" id="fb1"></span></div></div></div><div class="merke"><span class="h">Merke · So heißen die Zahlen</span>Die Aufgabe <b>Dividend : Divisor</b> heißt <b>Quotient</b>.<br>Das Ergebnis 7 heißt <b>Wert des Quotienten</b>.<br>Teilen ist die <b>Umkehrung</b> von Malnehmen.<div class="formel">56 : 8 = 7</div></div><div class="card"><h4>Wortspeicher</h4><table class="wsp"><tr><td><b>der Dividend</b></td><td>die Zahl, die du teilst</td></tr><tr><td><b>der Divisor</b></td><td>die Zahl, durch die du teilst</td></tr><tr><td><b>der Quotient</b></td><td>die Teilaufgabe. Das Ergebnis heißt: Wert des Quotienten</td></tr></table></div><div class="zeile task" id="t2" data-nr="2"><aside class="rand"><div class="nr">2</div><div class="niv"><i class="on"></i><i></i><i></i></div><div class="min">≈ 6 min</div><div class="rt"><b>Tipp</b>Divi<b>dend</b> steht vorne. Divi<b>sor</b> steht hinten.</div></aside><div><h3>Rechne mit den Fachwörtern.</h3><div class="auf zeilen">a) In 36 : 4 = 9 ist der Divisor die Zahl <input class="n fld" id="w1" data-t="num" data-l="WzQsIDBd" data-n="Divisor" inputmode="decimal" autocomplete="off" style="max-width:80px">.<br>b) In 36 : 4 = 9 ist der Wert des Quotienten die Zahl <input class="n fld" id="w2" data-t="num" data-l="WzksIDBd" data-n="Quotient" inputmode="decimal" autocomplete="off" style="max-width:80px">.<br>c) Der Dividend ist 40. Der Divisor ist 5. Der Wert des Quotienten ist <input class="n fld" id="w3" data-t="num" data-l="WzgsIDBd" data-n="40 : 5" inputmode="decimal" autocomplete="off" style="max-width:80px">.<br>d) Der Divisor ist 3. Der Wert des Quotienten ist 7. Der Dividend ist <input class="n fld" id="w4" data-t="num" data-l="WzIxLCAwXQ==" data-n="Dividend" inputmode="decimal" autocomplete="off" style="max-width:80px">.</div><div class="pruef"><button class="p" onclick="pruefe('2')">Prüfen</button><span class="fb" id="fb2"></span></div></div></div><div class="zeile task" id="t3" data-nr="3"><aside class="rand"><div class="nr">3</div><div class="niv"><i class="on"></i><i></i><i></i></div><div class="min">≈ 8 min</div><div class="rt"><b>Tipp</b><b>: 10</b> – streiche eine Null.<br><b>: 100</b> – streiche zwei Nullen.</div><div class="rk"><b>✓ Kontrolle</b>3. Spalte zusammen: 300.</div></aside><div><h3>Rechne im Kopf.</h3><div class="grid3 auf zeilen"><div>90 : 10 = <input class="n fld" id="n90x10" data-t="num" data-l="WzksIDBd" data-n="90 : 10" inputmode="decimal" autocomplete="off" style="max-width:80px"><br>400 : 10 = <input class="n fld" id="n400x10" data-t="num" data-l="WzQwLCAwXQ==" data-n="400 : 10" inputmode="decimal" autocomplete="off" style="max-width:80px"><br>2300 : 10 = <input class="n fld" id="n2300x10" data-t="num" data-l="WzIzMCwgMF0=" data-n="2300 : 10" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div>600 : 100 = <input class="n fld" id="n600x100" data-t="num" data-l="WzYsIDBd" data-n="600 : 100" inputmode="decimal" autocomplete="off" style="max-width:80px"><br>3500 : 100 = <input class="n fld" id="n3500x100" data-t="num" data-l="WzM1LCAwXQ==" data-n="3500 : 100" inputmode="decimal" autocomplete="off" style="max-width:80px"><br>8000 : 100 = <input class="n fld" id="n8000x100" data-t="num" data-l="WzgwLCAwXQ==" data-n="8000 : 100" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div>240 : 6 = <input class="n fld" id="n240x6" data-t="num" data-l="WzQwLCAwXQ==" data-n="240 : 6" inputmode="decimal" autocomplete="off" style="max-width:80px"><br>420 : 7 = <input class="n fld" id="n420x7" data-t="num" data-l="WzYwLCAwXQ==" data-n="420 : 7" inputmode="decimal" autocomplete="off" style="max-width:80px"><br>1800 : 9 = <input class="n fld" id="n1800x9" data-t="num" data-l="WzIwMCwgMF0=" data-n="1800 : 9" inputmode="decimal" autocomplete="off" style="max-width:80px"></div></div><div class="pruef"><button class="p" onclick="pruefe('3')">Prüfen</button><span class="fb" id="fb3"></span></div></div></div><div class="merke"><span class="h">Merke · Teilen mit Rest</span>17 : 5: In die 17 passen <b>3 Fünfer</b>. Es bleiben <b>2</b> übrig.<div style="max-width:480px"><svg viewBox="0 0 350 46" class="fig" style="width:100%;display:block"><circle cx="22" cy="24" r="4.6" fill="#0f766e"/><circle cx="35" cy="24" r="4.6" fill="#0f766e"/><circle cx="48" cy="24" r="4.6" fill="#0f766e"/><circle cx="61" cy="24" r="4.6" fill="#0f766e"/><circle cx="74" cy="24" r="4.6" fill="#0f766e"/><circle cx="107" cy="24" r="4.6" fill="#0f766e"/><circle cx="120" cy="24" r="4.6" fill="#0f766e"/><circle cx="133" cy="24" r="4.6" fill="#0f766e"/><circle cx="146" cy="24" r="4.6" fill="#0f766e"/><circle cx="159" cy="24" r="4.6" fill="#0f766e"/><circle cx="192" cy="24" r="4.6" fill="#0f766e"/><circle cx="205" cy="24" r="4.6" fill="#0f766e"/><circle cx="218" cy="24" r="4.6" fill="#0f766e"/><circle cx="231" cy="24" r="4.6" fill="#0f766e"/><circle cx="244" cy="24" r="4.6" fill="#0f766e"/><circle cx="277" cy="24" r="4.6" fill="#dc2626"/><circle cx="290" cy="24" r="4.6" fill="#dc2626"/><rect x="12" y="13" width="72" height="22" rx="8" fill="none" stroke="#1f2937" stroke-width="1.4"/><rect x="97" y="13" width="72" height="22" rx="8" fill="none" stroke="#1f2937" stroke-width="1.4"/><rect x="182" y="13" width="72" height="22" rx="8" fill="none" stroke="#1f2937" stroke-width="1.4"/><text x="318.0" y="28.5" text-anchor="middle" class="v">Rest 2</text></svg></div>Der Rest ist immer <b>kleiner</b> als der Divisor.<div class="formel">17 : 5 = 3 Rest 2</div></div><div class="zeile task" id="t4" data-nr="4"><aside class="rand"><div class="nr">4</div><div class="niv"><i class="on"></i><i class="on"></i><i></i></div><div class="min">≈ 10 min</div><div class="rt"><b>Tipp</b>Suche die größte Malaufgabe, die passt: 5 · 4 = 20.</div><div class="rk"><b>✓ Kontrolle</b>Alle Reste zusammen: 15.</div></aside><div><h3>Teile mit Rest.</h3><div class="grid2 auf zeilen"><div>23 : 4 = <input class="n fld" id="r0" data-t="num" data-l="WzUsIDBd" data-n="23 : 4" inputmode="decimal" autocomplete="off" style="max-width:80px"> Rest <input class="n fld" id="rr0" data-t="num" data-l="WzMsIDBd" data-n="Rest 23 : 4" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div>38 : 6 = <input class="n fld" id="r1" data-t="num" data-l="WzYsIDBd" data-n="38 : 6" inputmode="decimal" autocomplete="off" style="max-width:80px"> Rest <input class="n fld" id="rr1" data-t="num" data-l="WzIsIDBd" data-n="Rest 38 : 6" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div>50 : 7 = <input class="n fld" id="r2" data-t="num" data-l="WzcsIDBd" data-n="50 : 7" inputmode="decimal" autocomplete="off" style="max-width:80px"> Rest <input class="n fld" id="rr2" data-t="num" data-l="WzEsIDBd" data-n="Rest 50 : 7" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div>29 : 3 = <input class="n fld" id="r3" data-t="num" data-l="WzksIDBd" data-n="29 : 3" inputmode="decimal" autocomplete="off" style="max-width:80px"> Rest <input class="n fld" id="rr3" data-t="num" data-l="WzIsIDBd" data-n="Rest 29 : 3" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div>61 : 8 = <input class="n fld" id="r4" data-t="num" data-l="WzcsIDBd" data-n="61 : 8" inputmode="decimal" autocomplete="off" style="max-width:80px"> Rest <input class="n fld" id="rr4" data-t="num" data-l="WzUsIDBd" data-n="Rest 61 : 8" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div>47 : 9 = <input class="n fld" id="r5" data-t="num" data-l="WzUsIDBd" data-n="47 : 9" inputmode="decimal" autocomplete="off" style="max-width:80px"> Rest <input class="n fld" id="rr5" data-t="num" data-l="WzIsIDBd" data-n="Rest 47 : 9" inputmode="decimal" autocomplete="off" style="max-width:80px"></div></div><div class="pruef"><button class="p" onclick="pruefe('4')">Prüfen</button><span class="fb" id="fb4"></span></div></div></div><div class="zeile task" id="t5" data-nr="5"><aside class="rand"><div class="nr">5</div><div class="niv"><i class="on"></i><i></i><i></i></div><div class="min">≈ 5 min</div><div class="rt"><b>Tipp</b>84 : 6 = 14?<br>Rechne 14 · 6.</div></aside><div><h3>Stimmt das? Prüfe mit einer Malaufgabe.</h3><table class="g"><tr><th></th><th>stimmt</th><th>falsch</th></tr><tr class="fld" id="pr0" data-t="raster" data-l="MA==" data-n="1. 84 : 6 = 14" data-wort="p"><th class="l">1. 84 : 6 = 14</th><td><button class="bx" data-c="0" onclick="tippe(this)">P</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">A</button></td></tr><tr class="fld" id="pr1" data-t="raster" data-l="MQ==" data-n="2. 96 : 4 = 26" data-wort="p"><th class="l">2. 96 : 4 = 26</th><td><button class="bx" data-c="0" onclick="tippe(this)">L</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">R</button></td></tr><tr class="fld" id="pr2" data-t="raster" data-l="MA==" data-n="3. 75 : 5 = 15" data-wort="p"><th class="l">3. 75 : 5 = 15</th><td><button class="bx" data-c="0" onclick="tippe(this)">O</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">U</button></td></tr><tr class="fld" id="pr3" data-t="raster" data-l="MA==" data-n="4. 91 : 7 = 13" data-wort="p"><th class="l">4. 91 : 7 = 13</th><td><button class="bx" data-c="0" onclick="tippe(this)">B</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">S</button></td></tr><tr class="fld" id="pr4" data-t="raster" data-l="MQ==" data-n="5. 112 : 8 = 16" data-wort="p"><th class="l">5. 112 : 8 = 16</th><td><button class="bx" data-c="0" onclick="tippe(this)">T</button></td><td><button class="bx" data-c="1" onclick="tippe(this)">E</button></td></tr></table><div class="wortreihe">Lösungswort:<span class="wb" id="pw0"></span><span class="wb" id="pw1"></span><span class="wb" id="pw2"></span><span class="wb" id="pw3"></span><span class="wb" id="pw4"></span></div><div class="pruef"><button class="p" onclick="pruefe('5')">Prüfen</button><span class="fb" id="fb5"></span></div></div></div><div class="sek">Schriftlich teilen</div><div class="merke"><span class="h">Merke · 728 : 4 Schritt für Schritt</span><b>1.</b> 7 : 4 = 1. Schreibe 1. Rechne 1 · 4 = 4. Es bleiben 3.<br><b>2.</b> Hole die 2 herunter: 32 : 4 = 8. Es bleibt 0.<br><b>3.</b> Hole die 8 herunter: 8 : 4 = 2. Es bleibt 0. Fertig!<br><b>Merksatz:</b> teilen – malnehmen – abziehen – herunterholen.</div><div class="zeile task" id="t6" data-nr="6"><aside class="rand"><div class="nr">6</div><div class="niv"><i class="on"></i><i class="on"></i><i></i></div><div class="min">≈ 25 min</div><div class="rt"><b>Tipp</b>Passt der Divisor nicht in die 1. Ziffer? Nimm 2 Ziffern.</div><div class="ra"><b>Achtung</b>e) und f): Schreibe die <b>0</b> im Ergebnis mit!</div></aside><div><h3>Rechne schriftlich. Finde das Lösungswort.</h3><p class="hinweis">Rechne im Heft. Tippe dann das Ergebnis ein.</p><div class="grid2"><div class="feld"><b style="color:#0f766e">a)</b> 936 : 4 = <input class="n fld" id="s0" data-t="num" data-l="WzIzNCwgMF0=" data-n="936 : 4" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div class="feld"><b style="color:#0f766e">b)</b> 745 : 5 = <input class="n fld" id="s1" data-t="num" data-l="WzE0OSwgMF0=" data-n="745 : 5" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div class="feld"><b style="color:#0f766e">c)</b> 852 : 6 = <input class="n fld" id="s2" data-t="num" data-l="WzE0MiwgMF0=" data-n="852 : 6" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div class="feld"><b style="color:#0f766e">d)</b> 987 : 7 = <input class="n fld" id="s3" data-t="num" data-l="WzE0MSwgMF0=" data-n="987 : 7" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div class="feld"><b style="color:#0f766e">e)</b> 1624 : 8 = <input class="n fld" id="s4" data-t="num" data-l="WzIwMywgMF0=" data-n="1624 : 8" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div class="feld"><b style="color:#0f766e">f)</b> 2745 : 9 = <input class="n fld" id="s5" data-t="num" data-l="WzMwNSwgMF0=" data-n="2745 : 9" inputmode="decimal" autocomplete="off" style="max-width:80px"></div></div><table class="g" style="font-size:10.5pt;margin-top:2.5mm"><tr><th>Ergebnis</th><td>23</td><td>35</td><td>141</td><td>142</td><td>149</td><td>203</td><td>234</td><td>305</td></tr><tr><th>Buchstabe</th><td><b>S</b></td><td><b>N</b></td><td><b>L</b></td><td><b>I</b></td><td><b>E</b></td><td><b>E</b></td><td><b>T</b></td><td><b>R</b></td></tr></table><p style="margin:10px 0 0"><b>Lösungswort:</b> <input class="n fld" id="lw5" data-t="text" data-l="WyJURUlMRVIiXQ==" data-n="Lösungswort" autocomplete="off" autocapitalize="off" spellcheck="false" style="max-width:160px;text-align:left"></p><div class="pruef"><button class="p" onclick="pruefe('6')">Prüfen</button><span class="fb" id="fb6"></span></div></div></div><div class="zeile task" id="t7" data-nr="7"><aside class="rand"><div class="nr">7</div><div class="niv"><i class="on"></i><i class="on"></i><i></i></div><div class="min">≈ 12 min</div><div class="ra"><b>Achtung</b>Was passiert mit dem Rest? Denke genau nach.</div><div class="rk"><b>✓ Kontrolle</b>Alle Ergebnisse zusammen: 43.</div></aside><div><h3>Löse die Sachaufgaben.</h3><div style="margin-bottom:2.5mm"><b style="color:#0f766e">a)</b> 4 Freunde teilen sich 92 € gerecht.<div class="auf">Jeder bekommt <input class="n fld" id="q0" data-t="num" data-l="WzIzLCAwXQ==" data-n="Sachaufgabe a" inputmode="decimal" autocomplete="off" style="max-width:82px"> €.</div></div><div style="margin-bottom:2.5mm"><b style="color:#0f766e">b)</b> 26 Kinder essen in der Mensa. An einen Tisch passen 4 Kinder.<div class="auf">Man braucht <input class="n fld" id="q1" data-t="num" data-l="WzcsIDBd" data-n="Sachaufgabe b" inputmode="decimal" autocomplete="off" style="max-width:82px"> Tische.</div></div><div style="margin-bottom:2.5mm"><b style="color:#0f766e">c)</b> Ein Bauer hat 135 Eier. In eine Schachtel passen 10 Eier.<div class="auf">Er füllt <input class="n fld" id="q2" data-t="num" data-l="WzEzLCAwXQ==" data-n="Sachaufgabe c" inputmode="decimal" autocomplete="off" style="max-width:82px"> volle Schachteln.</div></div><div class="pruef"><button class="p" onclick="pruefe('7')">Prüfen</button><span class="fb" id="fb7"></span></div></div></div><div class="zeile task" id="t8" data-nr="★"><aside class="rand st"><div class="nr">★</div><div class="niv"><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="min">≈ 10 min</div><div class="rt"><b>Tipp</b>Probe: Ergebnis mal Divisor plus Rest.</div></aside><div><h3>Zusatz: Teile schriftlich mit Rest.</h3><p class="hinweis">Rechne im Heft.</p><div class="grid2"><div class="feld auf">1000 : 7 = <input class="n fld" id="x1000" data-t="num" data-l="WzE0MiwgMF0=" data-n="1000 : 7" inputmode="decimal" autocomplete="off" style="max-width:80px"> Rest <input class="n fld" id="y1000" data-t="num" data-l="WzYsIDBd" data-n="Rest 1000 : 7" inputmode="decimal" autocomplete="off" style="max-width:80px"></div><div class="feld auf">3457 : 8 = <input class="n fld" id="x3457" data-t="num" data-l="WzQzMiwgMF0=" data-n="3457 : 8" inputmode="decimal" autocomplete="off" style="max-width:80px"> Rest <input class="n fld" id="y3457" data-t="num" data-l="WzEsIDBd" data-n="Rest 3457 : 8" inputmode="decimal" autocomplete="off" style="max-width:80px"></div></div><div class="pruef"><button class="p" onclick="pruefe('8')">Prüfen</button><span class="fb" id="fb8"></span></div></div></div>
+<div class="card selbst"><h4>Das kann ich jetzt</h4><table style="width:100%"><tr><td></td><td class="c">😟</td><td class="c">🙂</td><td class="c">😎</td></tr><tr><td>Ich kann eine Teilaufgabe mit Malnehmen prüfen.</td><td class="c"><input type="radio" name="se0" value="0"></td><td class="c"><input type="radio" name="se0" value="1"></td><td class="c"><input type="radio" name="se0" value="2"></td></tr><tr><td>Ich kenne die Wörter Dividend, Divisor und Quotient.</td><td class="c"><input type="radio" name="se1" value="0"></td><td class="c"><input type="radio" name="se1" value="1"></td><td class="c"><input type="radio" name="se1" value="2"></td></tr><tr><td>Ich kann mit Rest teilen.</td><td class="c"><input type="radio" name="se2" value="0"></td><td class="c"><input type="radio" name="se2" value="1"></td><td class="c"><input type="radio" name="se2" value="2"></td></tr><tr><td>Ich kann schriftlich teilen.</td><td class="c"><input type="radio" name="se3" value="0"></td><td class="c"><input type="radio" name="se3" value="1"></td><td class="c"><input type="radio" name="se3" value="2"></td></tr></table></div>
+<div class="abgabe"><h4>Fertig? So gibst du ab:</h4><p>1. Tippe auf „PDF erstellen“. 2. Lade das PDF in IServ bei <b>Aufgaben</b> hoch. 3. Tippe auf „Alles löschen“, damit das iPad für das nächste Kind frei ist.</p>
+<button class="pdf" onclick="abgabe()">📄 PDF erstellen</button><button class="weg" id="wegBtn" onclick="loeschen()">🗑 Alles löschen</button><div id="abMsg" style="margin-top:6px;font-weight:700"></div></div>
+<footer>CC BY-SA 4.0 · Erstellt mit KI-Unterstützung, redaktionell geprüft von der Lehrkraft. Grafiken: selbst programmierte SVG-Zeichnungen (keine KI-Bilder), sofern nicht als „KI-generiert“ markiert. Keine Daten werden gesendet oder gespeichert.</footer></div><script>const META={"titel": "Teilen wie ein Profi", "woche": 4, "datei": "M5_W4_Teilen", "key": "lz-M5_W4_Teilen"};
+const $ = id => document.getElementById(id);
+const L = el => { try { return JSON.parse(decodeURIComponent(escape(atob(el.dataset.l)))); } catch(e) { return null; } };
+const zahl = v => { const m = String(v||"").replace(",",".").match(/-?\d+(\.\d+)?/); return m ? parseFloat(m[0]) : NaN; };
+const norm = s => String(s||"").toLowerCase().replace(/[.,;:!?"„“'()]/g,"").replace(/\s+/g," ").trim();
+let st = {x:{}, ok:{}, tries:{}};
+
+function speichern(){
+  const f = {}; document.querySelectorAll("input.n,select.n,textarea.frei,#name,#klasse").forEach(e => f[e.id] = e.value);
+  document.querySelectorAll('.selbst input:checked').forEach(e => f[e.name] = e.value);
+  try { sessionStorage.setItem(META.key, JSON.stringify({f, st})); } catch(e) {}
+}
+function laden(){
+  let d; try { d = JSON.parse(sessionStorage.getItem(META.key) || "null"); } catch(e) {}
+  if (!d) return; st = Object.assign({x:{}, ok:{}, tries:{}}, d.st || {});
+  for (const [k, v] of Object.entries(d.f || {})) { const e = $(k); if (e) e.value = v; else { const r = document.querySelector(`input[name="${k}"][value="${v}"]`); if (r) r.checked = true; } }
+  for (const [id, v] of Object.entries(st.x)) { const e = $(id); if (!e) continue;
+    if (e.dataset.t === "raster") rasterZeig(e, v); else if (e.dataset.t === "reihe") reiheZeig(e, v);
+    else if (e.dataset.t === "mark") markZeig(e, v); else if (e.dataset.t === "zeichnen") zeichneZeig(e, v); }
+  for (const t of Object.keys(st.ok)) if (st.ok[t] && $("c"+t)) $("c"+t).classList.add("ok");
+}
+document.addEventListener("input", speichern); document.addEventListener("change", speichern);
+
+// Raster
+function rasterZeig(tr, c){
+  tr.querySelectorAll(".bx").forEach(b => b.classList.toggle("sel", +b.dataset.c === c));
+  const w = tr.dataset.wort, i = [...tr.parentElement.querySelectorAll("tr.fld")].indexOf(tr);
+  const b = tr.querySelector(`.bx[data-c="${c}"]`); if (w && $(w+"w"+i)) $(w+"w"+i).textContent = b ? b.textContent : "";
+}
+function tippe(b){ const tr = b.closest("tr"); st.x[tr.id] = +b.dataset.c; tr.classList.remove("ok","no"); rasterZeig(tr, +b.dataset.c); speichern(); }
+// Reihe
+function reiheZeig(el, arr){ el.querySelectorAll(".rk-item").forEach(b => { const i = arr.indexOf(b.dataset.v); b.classList.toggle("on", i >= 0); b.querySelector(".rn").textContent = i >= 0 ? i+1 : ""; }); }
+function reiheTipp(b){ const el = b.closest(".reihe"); const a = st.x[el.id] || []; if (!a.includes(b.dataset.v)) a.push(b.dataset.v); st.x[el.id] = a; el.classList.remove("ok","no"); reiheZeig(el, a); speichern(); }
+function reiheNeu(id){ st.x[id] = []; $(id).classList.remove("ok","no"); reiheZeig($(id), []); speichern(); }
+// Markieren
+function markZeig(el, arr){ el.querySelectorAll(".mw").forEach(s => s.classList.toggle("on", arr.includes(+s.dataset.i))); }
+function markTipp(s){ const el = s.closest(".quelle"); let a = st.x[el.id] || []; const i = +s.dataset.i; a = a.includes(i) ? a.filter(x => x !== i) : a.concat(i); st.x[el.id] = a; el.classList.remove("ok","no"); markZeig(el, a); speichern(); }
+// Zeichnen
+function zeichneZeig(s, a){
+  const sx = +s.dataset.sx, sy = +s.dataset.sy, R = +s.dataset.r, x = sx + R*Math.cos(a*Math.PI/180), y = sy - R*Math.sin(a*Math.PI/180);
+  const l = s.querySelector(".zl2"), h = s.querySelector(".zh"); l.setAttribute("x2", x); l.setAttribute("y2", y); h.setAttribute("cx", x); h.setAttribute("cy", y); h.setAttribute("r", 10);
+}
+document.querySelectorAll("svg.zeichnen").forEach(s => {
+  let down = false;
+  const zu = ev => { const p = s.createSVGPoint(); p.x = ev.clientX; p.y = ev.clientY; const q = p.matrixTransform(s.getScreenCTM().inverse());
+    let a = Math.atan2(-(q.y - +s.dataset.sy), q.x - +s.dataset.sx) * 180/Math.PI; if (a < 0) a += 360; st.x[s.id] = a; s.classList.remove("ok","no"); zeichneZeig(s, a); };
+  s.addEventListener("pointerdown", e => { down = true; s.setPointerCapture(e.pointerId); zu(e); e.preventDefault(); });
+  s.addEventListener("pointermove", e => { if (down) zu(e); });
+  s.addEventListener("pointerup", () => { down = false; speichern(); });
+});
+
+// Prüfen
+function wert(el){ const t = el.dataset.t;
+  if (t === "num" || t === "wahl" || t === "text" || t === "frei") return el.value;
+  return st.x[el.id]; }
+function richtig(el){ const t = el.dataset.t, l = L(el), v = wert(el);
+  if (t === "num") return Math.abs(zahl(v) - l[0]) <= l[1];
+  if (t === "wahl") return v === l;
+  if (t === "text") return l.some(x => norm(x) === norm(v));
+  if (t === "raster") return v === l;
+  if (t === "reihe") return Array.isArray(v) && v.length === l.length && v.every((x, i) => x === l[i]);
+  if (t === "mark") return Array.isArray(v) && v.length === l.length && l.every(i => v.includes(i));
+  if (t === "zeichnen") return v !== undefined && Math.abs(((v - l[0] + 540) % 360) - 180) <= l[1];
+  return null; }
+function pruefe(task){
+  let r = 0, n = 0;
+  $("t"+task).querySelectorAll(".fld").forEach(el => { if (el.dataset.t === "frei") return; n++; const ok = richtig(el); if (ok) r++;
+    el.classList.remove("ok","no"); if (wert(el) !== undefined && wert(el) !== "" || el.dataset.t !== "raster") el.classList.add(ok ? "ok" : "no"); });
+  st.tries[task] = (st.tries[task] || 0) + 1;
+  const fb = $("fb"+task), alles = r === n;
+  fb.className = "fb " + (alles ? "ok" : "no");
+  fb.textContent = alles ? "✓ Super, alles richtig!" : `${r} von ${n} richtig. Schau dir die roten Felder noch einmal an.`;
+  if (alles && !st.ok[task]) st.ok[task] = st.tries[task];
+  if ($("c"+task)) $("c"+task).classList.toggle("ok", !!st.ok[task]); speichern();
+  return [r, n];
+}
+
+// Abgabe
+function gr(s){ return String(s).replace(/α/g,"alpha").replace(/β/g,"beta").replace(/γ/g,"gamma").replace(/δ/g,"delta").replace(/★/g,"*").replace(/→/g,"->").replace(/[„“]/g,'"'); }
+function anzeige(el){ const t = el.dataset.t, v = wert(el);
+  if (t === "raster") { const b = el.querySelector(`.bx[data-c="${v}"]`); return b ? b.textContent : "–"; }
+  if (t === "reihe") return (v && v.length) ? v.map((x, i) => `${i+1}. ${x}`).join("  ") : "–";
+  if (t === "mark") return (v && v.length) ? v.map(i => el.querySelector(`.mw[data-i="${i}"]`).textContent).join(", ") : "–";
+  if (t === "zeichnen") return v === undefined ? "–" : Math.round(v) + "°";
+  return v || "–"; }
+function abgabe(){
+  const name = $("name").value.trim();
+  if (!name) { $("abMsg").textContent = "Bitte schreibe zuerst oben deinen Namen hin."; $("name").scrollIntoView({behavior:"smooth", block:"center"}); return; }
+  $("abMsg").textContent = "";
+  const z = [["h", `${META.titel} · Woche ${META.woche} · Abgabe`], ["t", `Name: ${name}    Klasse: ${$("klasse").value}    Datum: ${new Date().toLocaleDateString("de-DE")}`], ["l"]];
+  let fertig = 0, gesamt = 0;
+  document.querySelectorAll(".task").forEach(task => { const id = task.id.slice(1); const pr = task.querySelector(".pruef");
+    let kopf = `${task.dataset.nr} ${task.querySelector("h3").textContent}`;
+    if (pr) { gesamt++; const [r, n] = pruefe(id); if (r === n) fertig++;
+      kopf += st.ok[id] ? `  (alles richtig, im ${st.ok[id]}. Versuch)` : `  (${r} von ${n} richtig)`; }
+    z.push(["b", kopf]);
+    task.querySelectorAll(".fld").forEach(el => { const ok = el.dataset.t === "frei" ? "" : (richtig(el) ? "  [richtig]" : "  [falsch]"); z.push(["t", `${el.dataset.n}: ${anzeige(el)}${ok}`]); });
+  });
+  z.push(["l"]); z.push(["b", "Das kann ich jetzt"]);
+  const sm = ["noch nicht", "mit Hilfe", "sicher"];
+  document.querySelectorAll(".selbst tr").forEach((tr, i) => { if (i === 0) return; const c = tr.querySelector("input:checked"); z.push(["t", `${tr.cells[0].textContent}  ->  ${c ? sm[+c.value] : "–"}`]); });
+  z.push(["l"]); z.push(["t", `Lernzeit-Pass: ${fertig} von ${gesamt} Aufgaben komplett richtig.`]);
+  if (!window.jspdf) { $("abMsg").textContent = "PDF geht hier nicht. Bitte die Seite über den QR-Code öffnen."; return; }
+  const doc = new window.jspdf.jsPDF({unit:"mm", format:"a4"}); let y = 18;
+  const ak = getComputedStyle(document.querySelector(".band")).backgroundColor.match(/\d+/g).map(Number);
+  doc.setFillColor(...ak); doc.rect(0,0,210,6,"F");
+  z.forEach(([k, t0]) => { const t = gr(t0 || "");
+    if (y > 280) { doc.addPage(); y = 18; }
+    if (k === "h") { doc.setFont("helvetica","bold"); doc.setFontSize(16); doc.setTextColor(...ak); doc.splitTextToSize(t, 180).forEach(s => { doc.text(s, 15, y); y += 7; }); y += 1; }
+    else if (k === "b") { doc.setFont("helvetica","bold"); doc.setFontSize(11.5); doc.setTextColor(31,41,55); y += 2; doc.splitTextToSize(t, 180).forEach(s => { doc.text(s, 15, y); y += 5.5; }); }
+    else if (k === "t") { doc.setFont("helvetica","normal"); doc.setFontSize(10.5); doc.setTextColor(31,41,55); doc.splitTextToSize(t, 175).forEach(s => { if (y > 285) { doc.addPage(); y = 18; } doc.text(s, 18, y); y += 5.2; }); }
+    else { doc.setDrawColor(200); doc.line(15, y, 195, y); y += 5; } });
+  doc.setFontSize(7.5); doc.setTextColor(120); doc.text("Erstellt auf dem iPad. Keine Daten wurden gesendet. Arbeitsblatt mit KI-Unterstützung erstellt, von der Lehrkraft geprüft.", 15, 292);
+  doc.save(`${META.datei}_${name.replace(/[^A-Za-zÄÖÜäöüß0-9]+/g,"_")}.pdf`);
+}
+function loeschen(){
+  const b = $("wegBtn"); if (!b.dataset.sicher) { b.dataset.sicher = 1; b.textContent = "Sicher? Nochmal tippen"; setTimeout(() => { delete b.dataset.sicher; b.textContent = "🗑 Alles löschen"; }, 4000); return; }
+  try { sessionStorage.removeItem(META.key); } catch(e) {} location.reload();
+}
+// Geodreieck
+const geo = $("geo"); let gx = 40, gy = 160, gr0 = 0;
+function geoSet(){ if (geo) geo.style.transform = `translate(${gx}px, ${gy}px) rotate(${gr0}deg)`; }
+function geoToggle(){ geo.classList.toggle("on"); $("geoCtl").classList.toggle("on"); geoSet(); }
+function geoRot(d){ gr0 += d; geoSet(); }
+if (geo) { let mode = null, sx, sy, ox, oy;
+  geo.addEventListener("pointerdown", e => { geo.setPointerCapture(e.pointerId); mode = e.target.id === "geoRotH" ? "rot" : "move"; sx = e.clientX; sy = e.clientY; ox = gx; oy = gy; e.preventDefault(); });
+  geo.addEventListener("pointermove", e => { if (!mode) return; if (mode === "move") { gx = ox + e.clientX - sx; gy = oy + e.clientY - sy; } else { gr0 = Math.atan2(e.clientY - (gy+172), e.clientX - (gx+170)) * 180/Math.PI + 90; } geoSet(); });
+  geo.addEventListener("pointerup", () => mode = null); }
+laden();
+</script><script>
+const zkS = el => (st.x[el.id] = st.x[el.id] || {r:[0,0], p:null});
+function zkZeig(el){ const s = zkS(el), k = +el.dataset.k, x0 = +el.dataset.x, y0 = +el.dataset.y, c = +el.dataset.c*k;
+  [0,1].forEach(i => { el.querySelector(".k"+i).setAttribute("r", s.r[i]*k); el.querySelector(".ra"+i).textContent = (s.r[i] ? String(s.r[i]).replace(".",",") : "–") + " cm"; });
+  if (s.p) { const [x,y] = s.p; el.querySelector(".dr").setAttribute("points", `${x0},${y0} ${x},${y} ${x0+c},${y0}`);
+    const q = el.querySelector(".pc"); q.setAttribute("cx",x); q.setAttribute("cy",y); const t = el.querySelector(".tc"); t.setAttribute("x",x+13); t.setAttribute("y",y-8); } }
+function zkR(b, i, d){ const el = b.closest(".zwrap"), s = zkS(el); s.r[i] = Math.max(0, Math.min(9, s.r[i] + d)); el.classList.remove("ok","no"); zkZeig(el); speichern(); }
+document.querySelectorAll(".zwrap").forEach(el => { const v = el.querySelector("svg"); let down = false;
+  const zu = e => { const p = v.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(v.getScreenCTM().inverse()); const s = zkS(el), k = +el.dataset.k, x0 = +el.dataset.x, y0 = +el.dataset.y, c = +el.dataset.c*k;
+    let P = [q.x, Math.min(q.y, y0)]; const [r1,r2] = s.r.map(r => r*k);   // rastet am Schnittpunkt ein
+    if (r1 && r2 && r1+r2 > c && Math.abs(r1-r2) < c) { const x = (r1*r1-r2*r2+c*c)/(2*c), y = Math.sqrt(r1*r1-x*x); if (Math.hypot(P[0]-x0-x, P[1]-y0+y) < 16) P = [x0+x, y0-y]; }
+    s.p = P; el.classList.remove("ok","no"); zkZeig(el); };
+  v.addEventListener("pointerdown", e => { down = true; v.setPointerCapture(e.pointerId); zu(e); e.preventDefault(); });
+  v.addEventListener("pointermove", e => { if (down) zu(e); }); v.addEventListener("pointerup", () => { down = false; speichern(); });
+  if (st.x[el.id]) zkZeig(el); });
+const zkMass = el => { const s = st.x[el.id]; if (!s || !s.p) return null; const k = +el.dataset.k, x0 = +el.dataset.x, y0 = +el.dataset.y, c = +el.dataset.c*k; return [Math.hypot(s.p[0]-x0, s.p[1]-y0)/k, Math.hypot(s.p[0]-x0-c, s.p[1]-y0)/k]; };
+const richtigAlt = richtig, anzeigeAlt = anzeige;
+richtig = el => { if (el.dataset.t !== "dreieck") return richtigAlt(el); const m = zkMass(el), l = L(el); return !!m && Math.abs(m[0]-l[0]) <= .15 && Math.abs(m[1]-l[1]) <= .15; };
+anzeige = el => { if (el.dataset.t !== "dreieck") return anzeigeAlt(el); const m = zkMass(el); return m ? `b = ${m[0].toFixed(1)} cm, a = ${m[1].toFixed(1)} cm`.replace(/\./g, ",") : "–"; };
+</script></body></html>
